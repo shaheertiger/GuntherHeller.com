@@ -21,8 +21,9 @@ import Sources from "./article/Sources.astro";
 import {
   type NFood, ncat, hasCatPage, nurl, per, fmtN, val, lcName, cap, titleCase, MAIN, VITAMINS, MINERALS, OTHER, SOURCE_NAME, possessive, guideDate, chainOf,
   servings, commonServing, servingPhrase, servingWithGrams, kcalIn, pageTitle, pageH1, pageDescription, calorieRank, similarThree, pctDV, type NDef,
-  HUB_CHAINS, chainItems,
+  HUB_CHAINS, chainItems, macroSplit, nutrientDef,
 } from "../lib/nutrition";
+import { pillarOf, siblingsOf, foodAnchor, rankingLinks } from "../lib/cluster";
 import { foodDates } from "../lib/lastmod";
 import { askFor, getFood } from "../lib/data";
 import { ORG_ARTICLE, breadcrumbLd, articleLd } from "../lib/schema";
@@ -86,6 +87,22 @@ const menu = chainHub ? chainItems(chainHub).map((x) => ({ x, kcal: kcalIn(x, co
 const menuPos = menu.findIndex((m) => m.x === food) + 1;
 const menuSims = chainHub ? menu.filter((m) => m.x !== food && m.x.id !== food.id).sort((a, b) => Math.abs(a.kcal - kcal0) - Math.abs(b.kcal - kcal0)).slice(0, 3).map((m) => m.x) : [];
 const sims = chainHub ? menuSims : similarThree(food);
+
+/* ---------------------------------------------------------------- cluster links (seo/BING-STRUCTURE.md) */
+// Pillar in the first 200 words; 6+ siblings inside sentences; up to 20 more in "Everything Else About"; every
+// nutrient ranking the food is on. Siblings never repeat the 3 compare foods, so each link is a new page.
+const pillar = pillarOf(food);
+const sib = siblingsOf(food, 26, sims);
+const kOf = (x: NFood) => (chainHub ? kcalIn(x, commonServing(x).grams) : Math.round(x.v.kcal));
+const kUnit = chainHub ? "per serving" : "per 100 g";
+const introLinks = sib.slice(0, 3).map((x) => x.food);
+// "Close swap" links stay inside the cluster; a small cluster falls back to the topical top-up.
+const inSib = sib.filter((x) => x.inCluster);
+const bottomLinks = (inSib.length >= 6 ? inSib.slice(3, 6) : [...inSib.slice(3), ...sib.filter((x) => !x.inCluster)].slice(0, 3)).map((x) => x.food);
+const everyIn = sib.filter((x) => x.inCluster).map((x) => x.food);
+const everyOut = sib.filter((x) => !x.inCluster).map((x) => x.food);
+const ranks = rankingLinks(food).slice(0, 6);
+const split = macroSplit(food);
 const compareText = chainHub && menu.length > 1
   ? `At ${kcal0} calories per serving, the ${name} ${menuPos === 1 ? "is the highest-calorie" : menuPos === menu.length ? "is the lowest-calorie" : `ranks ${ord(menuPos)} of ${menu.length}`} of the ${menu.length} ${chainHub.name} items on this site${menuPos === 1 || menuPos === menu.length ? "" : ", counting from the highest-calorie"}.`
   : rank.of > 1
@@ -124,7 +141,17 @@ if (has("204")) {
 // Hand-written questions, only the ones about nutrition (data/ask.json is mostly storage and safety, which is diagxcar's topic).
 const NUTRITION_Q = /calor|protein|carb|sugar|fat\b|fiber|fibre|keto|vitamin|mineral|sodium|healthy|nutrition|diet/i;
 const handWritten = food.storage ? askFor({ slug: food.storage }).filter(([qq]) => NUTRITION_Q.test(qq) && !/last|expire|go bad|fridge|shelf|freez|spoil|store/i.test(qq)) : [];
-const faq = [...q, ...handWritten].slice(0, 5);
+// Extra questions people ask, each answered from this food's numbers (6–8 questions, like the Bing winners).
+const extra: [string, string][] = [];
+if (!s0.perServing && s0.label !== "100 g") extra.push([`How many calories are in 100 g of ${lname}?`, `100 g of ${lname} has ${kcalIn(food, 100)} calories${has("203") && has("205") && has("204") ? `, ${amt("203", 100, " g")} of protein, ${amt("205", 100, " g")} of carbs and ${amt("204", 100, " g")} of fat` : ""}.`]);
+if (has("269") && per(v100("269")!, g0) >= 0.5) extra.push([`How much sugar is in ${lname}?`, `${cap(sp)} has ${amt("269", g0, " g")} of sugar.${s0.perServing ? "" : ` 100 g has ${fmtN(v100("269"), " g")}.`}`]);
+if (has("307")) { const na = per(v100("307")!, g0), pct = pctDV(na, nutrientDef("307")); extra.push([`How much sodium is in ${lname}?`, `${cap(sp)} has ${fmtN(na, " mg")} of sodium${pct != null ? ` (${pct}% of the Daily Value of 2,300 mg)` : ""}.`]); }
+const rival = sims[0];
+if (rival) {
+  const a = kOf(food), b = kOf(rival);
+  extra.push([`Does ${lname} have more calories than ${lcName(rival)}?`, `${a > b ? "Yes" : a < b ? "No" : "They are the same"}: ${chainHub ? "per serving" : "per 100 g"}, ${lname} ${plural ? "have" : "has"} ${a} calories and ${lcName(rival)} ${b}.`]);
+}
+const faq = [...q, ...handWritten, ...extra].slice(0, 8);
 
 /* ---------------------------------------------------------------- 6. sources */
 const fdcUrl = `https://fdc.nal.usda.gov/food-details/${food.id}/nutrients`;
@@ -149,12 +176,19 @@ const reviewed = r && r >= dates.modified ? r : null;
 const dek = chain
   ? `Calories, protein, carbs and fat in the ${name}, with the full nutrition facts label.`
   : `Calories, protein, carbs and fat in every common serving of ${lname}, plus the full nutrition facts label.`;
+// Numbered H2s ("1. … 2. …"), then the unnumbered closing blocks, as on the Bing-winning pages.
+const order = ["serv", ...(label.length ? ["facts"] : []), "cmp", ...(micros.length ? ["vit"] : []), ...(faq.length ? ["faq"] : [])];
+const no = (id: string) => `${order.indexOf(id) + 1}. `;
+const allName = pillar ? titleCase(pillar.name) : "Similar Foods";
 const toc: [string, string][] = [
-  ["serv-h", "Calories by Serving"],
-  ...(label.length ? [["facts-h", "Nutrition Facts"] as [string, string]] : []),
-  ["cmp-h", "How It Compares"],
-  ...(micros.length ? [["vit-h", "Vitamins and Minerals"] as [string, string]] : []),
-  ...(faq.length ? [["faq-h", "Frequently Asked Questions"] as [string, string]] : []),
+  ["serv-h", `${no("serv")}Calories by Serving`],
+  ...(label.length ? [["facts-h", `${no("facts")}Nutrition Facts`] as [string, string]] : []),
+  ["cmp-h", `${no("cmp")}How It Compares`],
+  ...(micros.length ? [["vit-h", `${no("vit")}Vitamins and Minerals`] as [string, string]] : []),
+  ...(faq.length ? [["faq-h", `${no("faq")}Frequently Asked Questions`] as [string, string]] : []),
+  ["all-h", `Everything Else About ${allName}`],
+  ["rel-h", "Related Guides"],
+  ["end-h", "The Bottom Line"],
 ];
 const jsonld = {
   "@context": "https://schema.org",
@@ -185,9 +219,13 @@ const jsonld = {
       </figure>
     )}
     <p class="food-answer">{lead}<sup class="cn"><a href={srcs[0].url} rel="nofollow noopener" title={srcs[0].name}>1</a></sup></p>
+    <p class="mt-3">{pillar
+      ? <>{chainHub ? `The ${name} is one of the ${pillar.count} items` : `${cap(lname)} ${plural ? "are" : "is"} one of the ${pillar.count} foods`} in our guide to <a class="alink" href={pillar.href}>{pillar.anchor}</a>.</>
+      : <>See <a class="alink" href={nurl.browse()}>calories by food group</a> for every food on this site.</>}
+      {introLinks.length > 0 && <> Closest in calories {kUnit}: {introLinks.map((x, i) => <>{i > 0 && (i === introLinks.length - 1 ? " and " : ", ")}<a class="alink" href={nurl.food(x)}>{foodAnchor(x)}</a> ({kOf(x)})</>)}.</>}</p>
 
     <section class="block-sec" aria-labelledby="serv-h">
-      <h2 id="serv-h">Calories in {titleCase(name)} by Serving Size</h2>
+      <h2 id="serv-h">{no("serv")}Calories in {titleCase(name)} by Serving Size</h2>
       <div class="tscroll mt-3">
         <table class="dtable serv-table">
           <caption class="vh">Calories, protein, carbs and fat in common servings of {lname}</caption>
@@ -208,7 +246,7 @@ const jsonld = {
 
     {label.length > 0 && (
       <section class="block-sec" aria-labelledby="facts-h">
-        <h2 id="facts-h">{titleCase(name)} Nutrition Facts</h2>
+        <h2 id="facts-h">{no("facts")}{titleCase(name)} Nutrition Facts</h2>
         <div class="nf-label mt-3">
           <p class="nf-serving">Serving size <span data-serving-label>{servingWithGrams(s0)}</span></p>
           <p class="nf-kcal"><span>Calories</span><b data-kcal data-v100={food.v.kcal}>{kcal0}</b></p>
@@ -231,7 +269,7 @@ const jsonld = {
     )}
 
     <section class="block-sec" aria-labelledby="cmp-h">
-      <h2 id="cmp-h">How {does === "do" ? "Do" : "Does"} {titleCase(name)} Compare?</h2>
+      <h2 id="cmp-h">{no("cmp")}How {does === "do" ? "Do" : "Does"} {titleCase(name)} Compare?</h2>
       <p class="mt-3">{compareText}{chainHub ? <> <a class="alink" href={nurl.chain(chainHub)}>All {chainHub.name} items</a>.</> : catPage && <> <a class="alink" href={nurl.cat(cat.slug)}>See all {catLower}</a>.</>}</p>
       {sims.length > 0 && (
         <ul class="cmp-list">
@@ -244,7 +282,7 @@ const jsonld = {
 
     {micros.length > 0 && (
       <section class="block-sec" aria-labelledby="vit-h">
-        <h2 id="vit-h">What Vitamins and Minerals Are in {titleCase(name)}?</h2>
+        <h2 id="vit-h">{no("vit")}What Vitamins and Minerals Are in {titleCase(name)}?</h2>
         <p class="mt-2 text-[15px] text-muted">For <span data-serving-label>{servingWithGrams(s0)}</span>. Nutrients USDA did not measure for this food are left out.</p>
         <div class="tscroll mt-3">
           <table class="dtable ntab">
@@ -258,12 +296,35 @@ const jsonld = {
 
     {faq.length > 0 && (
       <section class="block-sec" aria-labelledby="faq-h">
-        <h2 id="faq-h">Frequently Asked Questions</h2>
+        <h2 id="faq-h">{no("faq")}Frequently Asked Questions</h2>
         <div class="faq-acc mt-4">
           {faq.map(([qq, a]) => <details open><summary><h3>{qq}</h3></summary><p>{a}</p></details>)}
         </div>
       </section>
     )}
+
+    <section class="block-sec" aria-labelledby="all-h">
+      <h2 id="all-h">Everything Else About {allName}</h2>
+      {everyIn.length > 0 && (
+        <ul class="cmp-list">{everyIn.map((x) => <li><a href={nurl.food(x)}>{cap(foodAnchor(x))}</a><span>{kOf(x)} cal {kUnit}</span></li>)}</ul>
+      )}
+      {everyOut.length > 0 && (
+        <>
+          <h3 class="mt-5">Similar Foods from Other Groups</h3>
+          <ul class="cmp-list">{everyOut.map((x) => <li><a href={nurl.food(x)}>{cap(foodAnchor(x))}</a><span>{kOf(x)} cal {kUnit}</span></li>)}</ul>
+        </>
+      )}
+    </section>
+
+    <section class="block-sec" aria-labelledby="rel-h">
+      <h2 id="rel-h">Related Guides</h2>
+      <p class="mt-3">{ranks.length > 0 && <>{cap(lname)} {plural ? "are" : "is"} on {ranks.length === 1 ? "one" : ranks.length} of our nutrient rankings: {ranks.map((r, i) => <>{i > 0 && (i === ranks.length - 1 ? " and " : ", ")}<a class="alink" href={r.href}>{r.anchor}</a> (#{r.pos} of 100)</>)}. </>}Browse <a class="alink" href={nurl.browse()}>calories by food group</a>{chainHub ? <> or <a class="alink" href={nurl.restaurants()}>restaurant calories</a></> : ""}.</p>
+    </section>
+
+    <section class="block-sec" aria-labelledby="end-h">
+      <h2 id="end-h">The Bottom Line</h2>
+      <p class="mt-3">{cap(sp)} has {kcal0} calories{kcal0 > 0 && split.carbs + split.fat + split.protein > 0 ? `: ${split.carbs}% of them from carbs, ${split.fat}% from fat and ${split.protein}% from protein` : ""}.{bottomLinks.length > 0 && <> For a close swap, compare {bottomLinks.map((x, i) => <>{i > 0 && (i === bottomLinks.length - 1 ? " and " : ", ")}<a class="alink" href={nurl.food(x)}>{foodAnchor(x)}</a></>)}{pillar && <>, or see every food in <a class="alink" href={pillar.href}>{pillar.anchor}</a></>}.</>}</p>
+    </section>
 
     <Contributor path={path} updated={dates.modified} />
     {dx && <p class="mt-6">How long {lname} {plural ? "keep" : "keeps"}: <a class="alink" href={dx} rel="nofollow noopener">diagxcar.com</a>.</p>}

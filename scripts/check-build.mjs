@@ -164,6 +164,31 @@ for (const rel of calPages) {
 words.sort((a, b) => a - b);
 for (const rel of calPages) if (wordsIn(htmlOf.get(rel)) < 120) err(`${rel}: under 120 words: broken page?`);
 
+/* ---------------------------------------------------------------- Bing structure (seo/BING-STRUCTURE.md) */
+// Targets from thehonestreviewers.com's top pages by Bing clicks: 25+ unique internal links in the article, 6+ of
+// them inside body sentences, the pillar (hub) linked in the first 200 words, numbered H2s, the answer in the title.
+const STRUCT = { unique: 25, para: 6 };
+const linksIn = (s) => new Set([...s.matchAll(/href="(\/[^"#?]*\/)"/g)].map((m) => m[1]));
+const structStats = [], bareTitles = [];
+for (const rel of calPages) {
+  const html = htmlOf.get(rel);
+  const art = html.slice(html.indexOf("<article"), html.indexOf("</article>"));
+  const uniq = linksIn(art); uniq.delete(rel);
+  const para = new Set(); for (const m of art.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)) for (const l of linksIn(m[1])) para.add(l);
+  para.delete(rel);
+  structStats.push(uniq.size);
+  if (uniq.size < STRUCT.unique) err(`${rel}: ${uniq.size} unique internal links in the article (Bing structure needs ${STRUCT.unique}+)`);
+  if (para.size < STRUCT.para) err(`${rel}: ${para.size} internal links inside sentences (Bing structure needs ${STRUCT.para}+)`);
+  const hub = art.match(/href="(\/(?:food|restaurants)\/[a-z0-9-]*\/?)"/)?.[1];
+  const before = hub ? text(art.slice(0, art.indexOf(`href="${hub}"`))).split(" ").length : Infinity;
+  if (before > 200) err(`${rel}: no hub link in the first 200 words`);
+  if (!/<h2[^>]*>1\. /.test(art)) err(`${rel}: H2s are not numbered`);
+  const t = html.match(/<title>(.*?)<\/title>/)?.[1] ?? "";
+  if (!/\d/.test(t.replace(/^How Many Calories Are in [^?]*\?/, ""))) bareTitles.push(rel);
+}
+structStats.sort((a, b) => a - b);
+console.log(`check-build: Bing structure: unique internal links per calorie page min ${structStats[0]}, median ${structStats[structStats.length >> 1]}; ${bareTitles.length} titles too long for the answer${bareTitles.length ? ` (${bareTitles.slice(0, 5).join(", ")}…)` : ""}`);
+
 // USDA spot-check: the page's 100 g row against FoodData Central itself.
 const SPOT = json("seo/usda-spotcheck.json");
 const fmtN = (x) => { if (x === 0) return "0"; const a = Math.abs(x); const n = a >= 10 ? Math.round(x).toString() : a >= 0.1 ? (+x.toFixed(1)).toString() : (+x.toFixed(2)).toString(); return n === "0" ? "<0.1" : n; };

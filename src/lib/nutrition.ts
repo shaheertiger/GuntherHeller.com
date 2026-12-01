@@ -411,13 +411,25 @@ export const servingWithGrams = (s: Serving) => (s.perServing || s.label === "10
 
 const TITLE_MAX = 65;
 /**
- * "{Food} Calories: {N} per {serving} (Nutrition Facts)", at most 65 characters. Long names drop "(Nutrition
- * Facts)", then fall back to 100 g, then to "{Food} Calories and Nutrition Facts".
+ * <title> = the H1 question plus the answer, as the Bing-winning pages do (docs: seo/BING-STRUCTURE.md, rule T):
+ * "How Many Calories Are in an Egg? 72 Calories per 1 Large Egg". Too long → "… ? 72 per 1 large egg" →
+ * "… ? (72 Calories)" → "{Name} Calories: 72" → the bare question. The H1 stays the question alone.
  */
-/** <title> = the H1 question, word for word ("How Many Calories Are in Cooked Rice?"), as magazine articles do.
- *  The number goes in the first sentence and the meta description, not the title. */
+export function answerTitle(h1: string, kcal: number, serving: string | null) {
+  const name = h1.match(/^How Many Calories Are in (?:an? )?(.*)\?$/i)?.[1] ?? null;
+  const s = serving ? serving.replace(/\s*\(.*?\)/g, "").replace(/,.*$/, "").trim() : null;
+  const tries = [
+    ...(s ? [`${h1} ${kcal} Calories per ${titleCase(s).replace(/\b(\d+) G$/, "$1 g")}`, `${h1} ${kcal} per ${s}`] : []),
+    `${h1} (${kcal} Calories)`,
+    // Long names: keyword first, then the answer ("Applebee's Double Crunch Shrimp Calories: 1,030").
+    ...(name ? [`${name} Calories: ${kcal}`, `${name}: ${kcal} Calories`] : []),
+    h1,
+  ];
+  return tries.find((t) => t.length <= TITLE_MAX) ?? h1;
+}
 export function pageTitle(f: NFood) {
-  return pageH1(f);
+  const s = commonServing(f);
+  return answerTitle(pageH1(f), kcalIn(f, s.grams), s.perServing ? null : s.label);
 }
 /** H1: the question people type. */
 export const pageH1 = (f: NFood) => `How Many Calories Are in ${titleCase(f.name)}?`;
