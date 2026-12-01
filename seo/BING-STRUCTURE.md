@@ -7,7 +7,7 @@ number is computed from USDA or chain data, and no testing claims are made.
 
 | Rule (winning pages) | Here | Where |
 |---|---|---|
-| **T. The answer goes in the title** ("Generac Generator Cost in 2026: $6,500–$13,000") | `How Many Calories Are in an Egg? 72 Calories per 1 Large Egg`; if that is too long, `… ? (563 Calories)`, then `{Name} Calories: {N}`. The H1 stays the bare question. At most 65 characters. | `answerTitle()` in `src/lib/nutrition.ts` |
+| **T. Keyword first, then the answer** ("Generac Generator Cost in 2026: $6,500–$13,000") | `Apple Calories and Nutrition Facts: 95 per Medium Apple`; shorter forms for long names (`… (563 Calories)`, `{Name} Calories: {N}`). The H1 stays the question "How Many Calories Are in an Apple?". At most 65 characters. Wording chosen from Bing keyword data, below. | `answerTitle()` in `src/lib/nutrition.ts` |
 | Intro answers right away with numbers | Unchanged: the lead sentence gives the serving, calories and macros | both templates |
 | **Pillar linked in the first 200 words**, anchored on its keyword | "… one of the 42 foods in our guide to [calories in dairy & eggs]" (restaurant items link `[McDonald's calories]`) | `pillarOf()` in `src/lib/cluster.ts` |
 | **6–12 contextual body links**, anchor = the target's keyword | "Closest in calories per 100 g: [calories in X] (134), …", plus links in Related Guides and The Bottom Line | `siblingsOf()`, `foodAnchor()` |
@@ -45,11 +45,28 @@ Applied:
 | Pattern | Here |
 |---|---|
 | Description in Bing's quoted form | `Apple: 95 calories, 25 g carbs, 0.5 g protein and 0.3 g fat per 1 medium apple (182 g). Small apple (149 g): 77. Per 100 g: 52 calories.` (≤160 characters; small and large first) — `answerDescription()` |
-| "+ Size Chart" title for foods sold by size | `How Many Calories Are in an Apple? 95 Calories + Size Chart` (3+ sizes) — `answerTitle()` |
 | Lead with the medium size | `commonServing()` prefers "medium" (single portion, ≤400 g) |
 | Lead with one piece | "1 nugget", "1 chop", "1 tail" go first when the unit is the food itself and weighs 10–120 g (not a bean, not a whole pie crust); restaurant items keep their guide's order |
 | Every USDA size listed | Up to 6 sizes (extra small → jumbo) in the serving table, not 3 |
 | Breakdown list under the answer | "Calories by serving size" bullet list: `Small apple (149 g): 77 calories` … `Per 100 g` |
+
+## Bing keyword data (1 Dec 2026)
+
+`node scripts/bing-keywords.mjs 150` (key: the `apikey` env var, Bing Webmaster API) → `seo/bing-keywords.md`. Over Bing's
+nutrition searches for our 150 most-searched foods (8 weeks):
+
+| Pattern | Impressions | Foods | Used for |
+|---|---:|---:|---|
+| {food} nutrition facts | 19,351 | 53 | the title ("… Calories and Nutrition Facts") and the "{Food} Nutrition Facts" H2 |
+| {food} calories | 7,962 | 32 | the title starts with "{Food} Calories" |
+| calories in {food} | 7,681 | 19 | link text of every sibling link ("calories in cooked rice") |
+| how many calories in {food} | 5,552 | 10 | the H1 question |
+| do/does {food} have protein, protein in {food} | ~5,000 | 4–9 | FAQ "Does avocado have protein?" |
+| do/does {food} have fiber, fiber in {food} | ~2,700 | 3–5 | FAQ "Do sweet potatoes have fiber?" (only with 0.5 g+ per serving) |
+| is/are {food} healthy | 3,326 | 15 | not answered: it needs a health judgement, not a number |
+
+The Webmaster key gives keyword volume and related queries, not other sites' rankings (the Bing Web Search API that
+returned results was retired in 2025: 401). Top-3 comparisons need a SERP API or screenshots.
 
 ## Build gate
 

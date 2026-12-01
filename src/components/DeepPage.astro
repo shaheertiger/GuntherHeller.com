@@ -15,7 +15,7 @@ import Helpful from "./article/Helpful.astro";
 import Sources from "./article/Sources.astro";
 import {
   type NFood, ncat, hasCatPage, nurl, nfood, record, per, fmtN, val, cap, MAIN, VITAMINS, MINERALS, SOURCE_NAME, possessive, chainOf, titleCase,
-  calorieRank, pctDV, kcalIn, commonServing, HUB_CHAINS, chainItems, NFOODS, type NDef, answerTitle, macroSplit, answerDescription, hasSizeChart, sizeLabel,
+  calorieRank, pctDV, kcalIn, commonServing, HUB_CHAINS, chainItems, NFOODS, type NDef, answerTitle, macroSplit, answerDescription, sizeLabel,
 } from "../lib/nutrition";
 import { pillarOf, siblingsOf, foodAnchor, rankingLinks } from "../lib/cluster";
 import { foodDates } from "../lib/lastmod";
@@ -179,7 +179,7 @@ const nDV = srcs.length;
 /** H1 in title case, like the reference article ("How Many Calories Are in an Egg?"). */
 const tc = (t: string) => titleCase(t).replace(/\b(An|Vs|Per)\b(?!$)/g, (w) => w.toLowerCase());
 const h1 = tc(cfg.h1);
-const title = answerTitle(h1, L.kcal, leadServing, hasSizeChart(sizeCells.map((c) => ({ label: c.label }))));
+const title = answerTitle(h1, L.kcal, leadServing);
 const dek = `Calories for every size and serving of ${cfg.lc}, with protein, carbs, sugar, fiber and the full nutrition facts label.`;
 // Numbered H2s ("1. … 2. …"), then the unnumbered closing blocks, as on the Bing-winning pages.
 const order = ["tldr", ...secs.map((x) => x.id), ...(label.length ? ["facts"] : []), ...(micros.length ? ["vit"] : []), "cmp"];

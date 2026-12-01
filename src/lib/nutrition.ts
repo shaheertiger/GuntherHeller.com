@@ -422,31 +422,30 @@ export const servingWithGrams = (s: Serving) => (s.perServing || s.label === "10
 
 const TITLE_MAX = 65;
 /**
- * <title> = the H1 question plus the answer, as the Bing-winning pages do (docs: seo/BING-STRUCTURE.md, rule T):
- * "How Many Calories Are in an Egg? 72 Calories per 1 Large Egg". Too long → "… ? 72 per 1 large egg" →
- * "… ? (72 Calories)" → "{Name} Calories: 72" → the bare question. The H1 stays the question alone.
+ * <title>: keyword first, then the answer. Bing keyword data (seo/bing-keywords.md, Dec 2026): "{food} nutrition facts"
+ * (19k impressions over 53 foods), "{food} calories" (8k) and "calories in {food}" (7.7k) outweigh "how many calories
+ * in {food}" (5.5k), which the H1 question keeps covering. "Apple Calories and Nutrition Facts: 95 per Medium Apple";
+ * shorter forms for long names; the bare question last.
  */
-export function answerTitle(h1: string, kcal: number, serving: string | null, sizeChart = false) {
+export function answerTitle(h1: string, kcal: number, serving: string | null) {
   const name = h1.match(/^How Many Calories Are in (?:an? )?(.*)\?$/i)?.[1] ?? null;
-  const s = serving ? serving.replace(/\s*\(.*?\)/g, "").replace(/,.*$/, "").trim() : null;
-  const tries = [
-    // "How Many Calories in a Banana? 105 Calories + Size Chart": the hook Bing shows for foods sold by size.
-    ...(sizeChart ? [`${h1} ${kcal} Calories + Size Chart`] : []),
-    ...(s ? [`${h1} ${kcal} Calories per ${titleCase(s).replace(/\b(\d+) G$/, "$1 g")}`, `${h1} ${kcal} per ${s}`] : []),
-    `${h1} (${kcal} Calories)`,
-    // Long names: keyword first, then the answer ("Applebee's Double Crunch Shrimp Calories: 1,030").
-    ...(name ? [`${name} Calories: ${kcal}`, `${name}: ${kcal} Calories`] : []),
-    h1,
-  ];
+  const raw = serving ? serving.replace(/\s*\(.*?\)/g, "").replace(/,.*$/, "").trim() : null;
+  const s = raw ? titleCase(sizeLabel(raw)).replace(/\b(\d+) G$/, "$1 g") : null;
+  const tries = name ? [
+    ...(s ? [`${name} Calories and Nutrition Facts: ${kcal} per ${s}`, `${name} Calories & Nutrition Facts: ${kcal} per ${s}`] : []),
+    `${name} Calories and Nutrition Facts (${kcal} Calories)`,
+    `${name} Calories & Nutrition Facts: ${kcal}`,
+    ...(s ? [`${name} Calories: ${kcal} per ${s}`] : []),
+    `${name} Calories: ${kcal}`,
+    `${name}: ${kcal} Calories`,
+  ] : [];
   return tries.find((t) => t.length <= TITLE_MAX) ?? h1;
 }
 export function pageTitle(f: NFood) {
   const s = commonServing(f);
-  return answerTitle(pageH1(f), kcalIn(f, s.grams), s.perServing ? null : s.label, hasSizeChart(servings(f)));
+  return answerTitle(pageH1(f), kcalIn(f, s.grams), s.perServing ? null : s.label);
 }
 const SIZE_WORD = /\b(extra small|small|medium|large|extra large|jumbo)\b/i;
-/** A food sold by size (small / medium / large …): its page carries a size chart. */
-export const hasSizeChart = (S: { label: string }[]) => S.filter((x) => SIZE_WORD.test(x.label)).length >= 3;
 /** "1 small apple" → "Small apple"; "1 cup" → "1 cup". */
 export const sizeLabel = (label: string) => {
   // USDA's "1 potato medium" → "medium potato"; "(2½ in)" asides go (the grams follow in brackets anyway).
