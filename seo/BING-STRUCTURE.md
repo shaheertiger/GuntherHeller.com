@@ -50,6 +50,22 @@ Applied:
 | Every USDA size listed | Up to 6 sizes (extra small → jumbo) in the serving table, not 3 |
 | Breakdown list under the answer | "Calories by serving size" bullet list: `Small apple (149 g): 77 calories` … `Per 100 g` |
 
+## "Good for you", "Rich in", halves and counts (1 Dec 2026)
+
+Owner's SERP screenshots for "are cashews / bananas / grapes / apples… good for you": every result and AI Overview
+citation is a medical brand (Healthline, Cleveland Clinic, WebMD, Mayo, Verywell Health). Their health claims (heart,
+blood sugar, inflammation) need studies; we make none. But each AI Overview opens with a numbers-only bullet ("Rich in
+nutrients: a medium banana offers 105 calories, 3 g of fiber, 422 mg potassium…"), and that we can supply.
+
+| What | Here |
+|---|---|
+| FAQ "Are bananas good for you?" (first question; a section on deep pages) | `goodForYou()`: the nutrients the FDA calls high (20%+ DV) or a good source (10–19% DV), sugar, saturated fat and sodium, and the FDA "low" limits met. Judged on a real portion: 1 oz for nuts, a count for piece foods, else 1 cup, else the measure closest to 100 g |
+| "Rich in …" in the description | `Avocado: 240 calories… per 1 avocado (150 g). Rich in fiber (36% DV) and copper (32% DV).` (3, 2 or 1 nutrients, whichever fits 160 characters) |
+| "half avocado calories" | `½ avocado (75 g): 120 calories`: half of a 100–400 g USDA item (`"½ 1 fruit"` in `data/deep-pages.json`) |
+| "10 piece chicken nuggets calories" | 4, 6, 10 and 20 of a 2–40 g piece (`4 nuggets (64 g): 196 calories`) |
+
+check-build accepts a half or a count only when it is exactly that multiple of a USDA measure.
+
 ## Bing keyword data (1 Dec 2026)
 
 `node scripts/bing-keywords.mjs 150` (key: the `apikey` env var, Bing Webmaster API) → `seo/bing-keywords.md`. Over Bing's

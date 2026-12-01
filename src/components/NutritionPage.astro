@@ -21,7 +21,7 @@ import Sources from "./article/Sources.astro";
 import {
   type NFood, ncat, hasCatPage, nurl, per, fmtN, val, lcName, cap, titleCase, MAIN, VITAMINS, MINERALS, OTHER, SOURCE_NAME, possessive, guideDate, chainOf,
   servings, commonServing, servingPhrase, servingWithGrams, kcalIn, pageTitle, pageH1, pageDescription, calorieRank, similarThree, pctDV, type NDef,
-  HUB_CHAINS, chainItems, macroSplit, nutrientDef, sizeLabel,
+  HUB_CHAINS, chainItems, macroSplit, nutrientDef, sizeLabel, goodForYou, type Serving,
 } from "../lib/nutrition";
 import { pillarOf, siblingsOf, foodAnchor, rankingLinks } from "../lib/cluster";
 import { foodDates } from "../lib/lastmod";
@@ -68,7 +68,15 @@ const macros = [["203", "protein"], ["205", "carbs"], ["204", "fat"]].filter(([k
 const andList = (xs: string[]) => xs.join(", ").replace(/, ([^,]*)$/, " and $1");
 const nonzero = macros.filter(([k]) => per(v100(k)!, g0) > 0), zero = macros.filter(([k]) => per(v100(k)!, g0) === 0);
 const lead = `${cap(servingPhrase(food, s0))}${s0.label === "100 g" || s0.perServing ? "" : ` (${+g0.toFixed(1)} g)`} has ${kcal0} calories${nonzero.length ? `, with ${andList(nonzero.map(([k, w]) => `${amt(k, g0, " g")} of ${w}`))}` : ""}${zero.length ? `${nonzero.length ? "," : ""} and no ${zero.map(([, w]) => w).join(" or ").replace(/ or ([^ ]*) or /, ", $1 or ")}` : ""}.`;
-const rows = S.map((s) => ({ s, kcal: kcalIn(food, s.grams), cells: macros.map(([k]) => amt(k, s.grams, " g")) }))
+// Halves and counts people search ("half avocado calories", "10 piece chicken nuggets calories"), worked out from
+// USDA's own measure for one: ½ of a 100–400 g item, or 4 / 6 / 10 / 20 of a 2–40 g piece. Not for restaurant items.
+const pl = (w: string) => (/[^aeiou]y$/.test(w) ? w.replace(/y$/, "ies") : /(s|sh|ch|x)$/.test(w) ? `${w}es` : `${w}s`);
+const one = chain ? null : S.find((x) => !x.perServing && /^1 [a-z]/i.test(x.label) && !/\b(cup|cups|tbsp|tsp|tablespoon|teaspoon|oz|lb|slice|serving|package|container|can|bottle|stick)\b/i.test(x.label));
+const extraServ: Serving[] = !one ? [] : one.grams >= 100 && one.grams <= 400 && !/\b(small|medium|large|jumbo)\b/i.test(one.label)
+  ? [{ label: `½ ${one.label.replace(/^1 /, "")}`, grams: one.grams / 2, ofFood: one.ofFood }]
+  : one.grams >= 2 && one.grams <= 40 ? [4, 6, 10, 20].map((n) => ({ label: `${n} ${pl(one.label.replace(/^1 /, ""))}`, grams: one.grams * n, ofFood: false })) : [];
+const Sx: Serving[] = [...S.filter((x) => x.label !== "100 g"), ...extraServ, ...S.filter((x) => x.label === "100 g")];
+const rows = Sx.map((s) => ({ s, kcal: kcalIn(food, s.grams), cells: macros.map(([k]) => amt(k, s.grams, " g")) }))
   // A row with only zeros says nothing (water, plain tea): keep it only if calories or a macro is above zero.
   .filter((r) => zeroCal || r.kcal > 0 || r.cells.some((c) => !/^0 g$/.test(c)));
 // A per-serving chain item has no weight: the picker only multiplies servings.
@@ -151,6 +159,13 @@ const NUTRITION_Q = /calor|protein|carb|sugar|fat\b|fiber|fibre|keto|vitamin|min
 const handWritten = food.storage ? askFor({ slug: food.storage }).filter(([qq]) => NUTRITION_Q.test(qq) && !/last|expire|go bad|fridge|shelf|freez|spoil|store/i.test(qq)) : [];
 // Extra questions people ask, each answered from this food's numbers (6–8 questions, like the Bing winners).
 const extra: [string, string][] = [];
+// "Are bananas good for you?" (Bing: ~13k a month over 20 foods), answered with FDA label definitions only.
+// Judged on a real portion, not "1 grape": 1 oz for nuts and seeds (the label serving), else the measure closest to 100 g.
+const real = Sx.filter((x) => x.label !== "100 g" && x.grams >= 28 && x.grams <= 250);
+const near100 = (xs: Serving[]) => [...xs].sort((a, b) => Math.abs(a.grams - 100) - Math.abs(b.grams - 100))[0];
+const counts = real.filter((x) => extraServ.includes(x) && !x.label.startsWith("½"));
+const gs = s0.perServing ? s0 : real.find((x) => /^1 oz$/.test(x.label)) ?? (s0.label === one?.label && one?.label !== S.find((x) => /^1 cup\b/.test(x.label))?.label && counts.length && s0.grams >= 10 ? near100(counts) : undefined) ?? real.find((x) => /^1 cup\b/.test(x.label)) ?? near100(real) ?? s0;
+const good: [string, string] = [`${Is} ${lname} good for you?`, goodForYou(food, gs.grams, servingPhrase(food, gs), kcalIn(food, gs.grams))];
 if (!s0.perServing && s0.label !== "100 g") extra.push([`How many calories are in 100 g of ${lname}?`, `100 g of ${lname} has ${kcalIn(food, 100)} calories${has("203") && has("205") && has("204") ? `, ${amt("203", 100, " g")} of protein, ${amt("205", 100, " g")} of carbs and ${amt("204", 100, " g")} of fat` : ""}.`]);
 if (has("269") && per(v100("269")!, g0) >= 0.5) extra.push([`How much sugar is in ${lname}?`, `${cap(sp)} has ${amt("269", g0, " g")} of sugar.${s0.perServing ? "" : ` 100 g has ${fmtN(v100("269"), " g")}.`}`]);
 if (has("307")) { const na = per(v100("307")!, g0), pct = pctDV(na, nutrientDef("307")); extra.push([`How much sodium is in ${lname}?`, `${cap(sp)} has ${fmtN(na, " mg")} of sodium${pct != null ? ` (${pct}% of the Daily Value of 2,300 mg)` : ""}.`]); }
@@ -159,7 +174,7 @@ if (rival) {
   const a = kOf(food), b = kOf(rival);
   extra.push([`Does ${lname} have more calories than ${lcName(rival)}?`, `${a > b ? "Yes" : a < b ? "No" : "They are the same"}: ${chainHub ? "per serving" : "per 100 g"}, ${lname} ${plural ? "have" : "has"} ${a} calories and ${lcName(rival)} ${b}.`]);
 }
-const faq = [...q, ...handWritten, ...extra].slice(0, 8);
+const faq = [good, ...q, ...handWritten, ...extra].slice(0, 9);
 
 /* ---------------------------------------------------------------- 6. sources */
 const fdcUrl = `https://fdc.nal.usda.gov/food-details/${food.id}/nutrients`;
@@ -227,16 +242,16 @@ const jsonld = {
       </figure>
     )}
     <p class="food-answer">{lead}<sup class="cn"><a href={srcs[0].url} rel="nofollow noopener" title={srcs[0].name}>1</a></sup></p>
-    {!s0.perServing && S.length > 1 && (
-      <>
-        <p class="size-head">Calories by serving size</p>
-        <ul class="size-list">{S.map((x) => <li><b>{x.label === "100 g" ? "Per 100 g" : sizeLabel(x.label)}</b>{x.label !== "100 g" && ` (${+x.grams.toFixed(1)} g)`}: {kcalIn(food, x.grams)} calories</li>)}</ul>
-      </>
-    )}
     <p class="mt-3">{pillar
       ? <>{chainHub ? `The ${name} is one of the ${pillar.count} items` : `${cap(lname)} ${plural ? "are" : "is"} one of the ${pillar.count} foods`} in our guide to <a class="alink" href={pillar.href}>{pillar.anchor}</a>.</>
       : <>See <a class="alink" href={nurl.browse()}>calories by food group</a> for every food on this site.</>}
       {introLinks.length > 0 && <> Closest in calories {kUnit}: {introLinks.map((x, i) => <>{i > 0 && (i === introLinks.length - 1 ? " and " : ", ")}<a class="alink" href={nurl.food(x)}>{foodAnchor(x)}</a> ({kOf(x)})</>)}.</>}</p>
+    {!s0.perServing && Sx.length > 1 && (
+      <>
+        <p class="size-head">Calories by serving size</p>
+        <ul class="size-list">{Sx.map((x) => <li><b>{x.label === "100 g" ? "Per 100 g" : sizeLabel(x.label)}</b>{x.label !== "100 g" && ` (${+x.grams.toFixed(1)} g)`}: {kcalIn(food, x.grams)} calories</li>)}</ul>
+      </>
+    )}
 
     <section class="block-sec" aria-labelledby="serv-h">
       <h2 id="serv-h">{no("serv")}Calories in {titleCase(name)} by Serving Size</h2>
