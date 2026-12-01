@@ -329,6 +329,35 @@ export function goodSources(f: NFood, grams: number) {
     .slice(0, 3);
 }
 
+/** "Vitamin B6 (pyridoxine)" → "vitamin B6"; "Fiber, total dietary" → "fiber". */
+const nutName = (d: NDef) => {
+  const n = d.name.replace(/ \(.*\)$/, "").replace(/,.*$/, "");
+  return /^Vitamin/.test(n) ? n.replace(/^Vitamin/, "vitamin") : n.charAt(0).toLowerCase() + n.slice(1);
+};
+const andJoin = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
+/** Nutrients at 10%+ of the Daily Value in this amount, largest first (FDA: 20%+ "high", 10–19% "good source"). */
+export const richIn = (f: NFood, grams: number) => goodSources(f, grams).map((g) => ({ name: nutName(g.d), pct: g.pct, high: g.pct >= 20 }));
+/** "vitamin B6 (25% DV) and fiber (11% DV)" */
+export const richText = (f: NFood, grams: number, n = 3) => andJoin(richIn(f, grams).slice(0, n).map((x) => `${x.name} (${x.pct}% DV)`));
+/**
+ * "Are bananas good for you?" answered with numbers and FDA definitions only: which nutrients reach "high" (20%+ DV)
+ * or "good source" (10–19% DV), and the sugar, saturated fat and sodium in the same serving, with the FDA's "low"
+ * thresholds where they are met. No health claims (heart, blood sugar, weight): those need studies, not label data.
+ */
+export function goodForYou(f: NFood, grams: number, serving: string, kcal: number) {
+  const r = richIn(f, grams), hi = r.filter((x) => x.high), good = r.filter((x) => !x.high);
+  const v = (k: string) => (val(f, k) == null ? null : per(val(f, k)!, grams));
+  const parts = [
+    hi.length ? `high in ${andJoin(hi.map((x) => `${x.name} (${x.pct}% of the Daily Value)`))}` : "",
+    good.length ? `a good source of ${andJoin(good.map((x) => `${x.name} (${x.pct}% DV)`))}` : "",
+  ].filter(Boolean);
+  const sug = v("269"), sat = v("606"), na = v("307"), fat = v("204");
+  const has = [sug != null ? `${fmtN(sug, " g")} of sugar` : "", sat != null ? `${fmtN(sat, " g")} of saturated fat` : "", na != null ? `${fmtN(na, " mg")} of sodium` : ""].filter(Boolean);
+  const low = [kcal <= 40 ? "low calorie (40 or less)" : "", fat != null && fat <= 3 ? "low fat (3 g or less)" : "", na != null && na <= 140 ? "low sodium (140 mg or less)" : ""].filter(Boolean);
+  const has_ = /^(\d+(\.\d+)?|½)\s/.test(serving) && !/^1\s/.test(serving) && !/^\d+(\.\d+)?\s*(g|oz|cups?|tbsp|tsp)\b/.test(serving) ? "have" : "has";
+  return `${cap(serving)} ${has_} ${kcal} calories. ${parts.length ? `By the FDA's definitions ${has_ === "have" ? "they are" : "it is"} ${parts.join(", and ")}.` : `It is under 10% of the Daily Value for protein, fiber and every vitamin and mineral measured, so by the FDA's definition it is not a good source of any of them.`}${has.length ? ` ${has_ === "have" ? "They have" : "It has"} ${andJoin(has)}.` : ""}${low.length ? ` Per serving it meets the FDA's limits for ${andJoin(low)}.` : ""}`;
+}
+
 export function summary(f: NFood) {
   const s = defaultServing(f);
   const kcal = Math.round(per(f.v.kcal, s[1]));
@@ -458,7 +487,7 @@ export const sizeLabel = (label: string) => {
  * "Apple: 95 calories, 25 g carbs, 0.5 g protein and 0.3 g fat per 1 medium apple (182 g). Small apple (149 g): 77;
  *  large apple (223 g): 116. Per 100 g: 52 calories." Parts drop from the end until it fits 160 characters.
  */
-export function answerDescription(o: { name: string; kcal: number; carbs: number | null; protein: number | null; fat: number | null; serving: string; grams: number | null; sizes: { label: string; grams: number; kcal: number }[]; per100: number | null }) {
+export function answerDescription(o: { name: string; kcal: number; carbs: number | null; protein: number | null; fat: number | null; serving: string; grams: number | null; sizes: { label: string; grams: number; kcal: number }[]; per100: number | null; rich?: string[] }) {
   const m = (x: number | null, w: string) => (x == null ? null : `${fmtN(x, " g").replace(/^<0.1 g$/, "under 0.1 g")} ${w}`);
   const macros = [m(o.carbs, "carbs"), m(o.protein, "protein"), m(o.fat, "fat")].filter(Boolean) as string[];
   const head = `${o.name}: ${o.kcal} calories${macros.length ? `, ${macros.slice(0, -1).join(", ")}${macros.length > 1 ? " and " : ""}${macros.at(-1)}` : ""} per ${SIZE_WORD.test(o.serving) ? sizeLabel(o.serving).replace(/^(?=[A-Z])/, "1 ").replace(/^1 (\w)/, (_m, c) => `1 ${c.toLowerCase()}`) : o.serving}${o.grams ? ` (${+o.grams.toFixed(1)} g)` : ""}.`;
@@ -466,10 +495,13 @@ export function answerDescription(o: { name: string; kcal: number; carbs: number
   const pri = (l: string) => (/^(1 )?small\b|\bsmall$/i.test(sizeLabel(l).toLowerCase()) ? 0 : /^(1 )?large\b|\blarge$/i.test(sizeLabel(l).toLowerCase()) ? 1 : SIZE_WORD.test(l) ? 2 : 3);
   const sizes = [...o.sizes].sort((a, b) => pri(a.label) - pri(b.label)).map((x) => `${sizeLabel(x.label)} (${+x.grams.toFixed(1)} g): ${x.kcal}`);
   const tail = o.per100 != null ? ` Per 100 g: ${o.per100} calories.` : "";
-  for (let n = sizes.length; n >= 0; n--) {
-    const t = `${head}${n ? ` ${sizes.slice(0, n).join("; ")}.` : ""}${tail}`;
-    if (t.length <= 160) return t;
-  }
+  // "Rich in vitamin B6 (25% DV) and fiber (11% DV)": nutritionvalue.org's form. Sizes give way first, then this.
+  // Up to 3 nutrients, fewer when that is what fits.
+  for (const r of [...(o.rich ?? []).filter(Boolean).map((x) => ` Rich in ${x}.`), ""])
+    for (let n = sizes.length; n >= 0; n--) {
+      const t = `${head}${n ? ` ${sizes.slice(0, n).join("; ")}.` : ""}${r}${tail}`;
+      if (t.length <= 160) return t;
+    }
   return head.length <= 160 ? head : head.slice(0, 157).replace(/\s\S*$/, "") + "…";
 }
 /** H1: the question people type. */
@@ -496,6 +528,7 @@ export function pageDescription(f: NFood) {
     serving: s.perServing ? s.label : s.label === "100 g" ? "100 g" : s.label, grams: s.perServing || s.label === "100 g" ? null : s.grams,
     sizes: S.filter((x) => x.label !== s.label && x.label !== "100 g" && !x.perServing).map((x) => ({ label: x.label, grams: x.grams, kcal: kcalIn(f, x.grams) })),
     per100: s.grams === 100 || s.perServing ? null : kcalIn(f, 100),
+    rich: [3, 2, 1].map((n) => richText(f, s.grams, n)),
   });
 }
 

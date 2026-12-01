@@ -125,7 +125,9 @@ for (const rel of calPages) {
     const g = r.g ?? +r.label.match(/\(([\d.]+) g\)$/)?.[1];
     if (!g) { err(`${rel}: serving "${r.label}" has no weight`); continue; }
     if (g !== 100 || !r.named) {
-      const portion = r.rec.p.find(([, w, nw]) => !nw && Math.abs(w - g) < 0.051);
+      // A half or a count (½, 4, 6, 10, 20) of one USDA measure is that measure times n (seo/BING-STRUCTURE.md).
+      const n = r.label.startsWith("½ ") ? 0.5 : +(r.label.match(/^(4|6|10|20) /)?.[1] ?? 1);
+      const portion = r.rec.p.find(([, w, nw]) => !nw && (Math.abs(w - g) < 0.051 || Math.abs(w * n - g) < 0.051 * Math.max(1, n)));
       if (!portion) err(`${rel}: serving "${r.label}" (${g} g) is not a USDA measure of ${r.rec.slug}`);
     }
     if (Math.abs(r.kcal - (r.rec.v.kcal * g) / 100) > 0.5) err(`${rel}: "${r.label}" shows ${r.kcal} kcal, ${r.rec.slug} gives ${((r.rec.v.kcal * g) / 100).toFixed(1)}`);

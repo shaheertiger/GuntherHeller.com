@@ -278,7 +278,7 @@
     "an avocado"
    ],
    "sizes": {
-    "h2": "How many calories are in an avocado, a slice and a cup?",
+    "h2": "How many calories are in an avocado, half an avocado, a slice and a cup?",
     "rows": [
      [
       "avocado",
@@ -289,6 +289,11 @@
       "avocado",
       "1 fruit",
       "1 avocado"
+     ],
+     [
+      "avocado",
+      "½ 1 fruit",
+      "½ avocado"
      ],
      [
       "avocado",

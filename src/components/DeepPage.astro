@@ -15,7 +15,7 @@ import Helpful from "./article/Helpful.astro";
 import Sources from "./article/Sources.astro";
 import {
   type NFood, ncat, hasCatPage, nurl, nfood, record, per, fmtN, val, cap, MAIN, VITAMINS, MINERALS, SOURCE_NAME, possessive, chainOf, titleCase,
-  calorieRank, pctDV, kcalIn, commonServing, HUB_CHAINS, chainItems, NFOODS, type NDef, answerTitle, macroSplit, answerDescription, sizeLabel,
+  calorieRank, pctDV, kcalIn, commonServing, HUB_CHAINS, chainItems, NFOODS, type NDef, answerTitle, macroSplit, answerDescription, sizeLabel, goodForYou, richText,
 } from "../lib/nutrition";
 import { pillarOf, siblingsOf, foodAnchor, rankingLinks } from "../lib/cluster";
 import { foodDates } from "../lib/lastmod";
@@ -36,8 +36,10 @@ const dates = foodDates(food);
 
 /* ---------------------------------------------------------------- records and measures (fail loudly) */
 const rec = (slug: string) => { const r = record(slug); if (!r) throw new Error(`data/deep-pages.json (${food.slug}): no record "${slug}"`); return r; };
-const grams = (r: NFood, measure: string) => {
+const grams = (r: NFood, measure: string): number => {
   if (measure === "100 g") return 100;
+  // "½ 1 fruit": half of a USDA measure ("half avocado calories" is searched on Bing).
+  if (measure.startsWith("½ ")) return grams(r, measure.slice(2)) / 2;
   const p = r.p.find(([l]) => l === measure);
   if (!p || p[2]) throw new Error(`data/deep-pages.json (${food.slug}): record ${r.slug} has no weighed measure "${measure}"`);
   return p[1];
@@ -96,6 +98,8 @@ const MEANINGFUL = 0.5;
 if (C != null && C > 0 && FIB != null && FIB >= MEANINGFUL) secs.push({ id: "net-carbs", h2: `How many net carbs are in ${cfg.noun}?`, answer: `${cap(cfg.lead[2])} has ${gstr(Math.max(0, C - FIB))} of net carbs: ${gstr(C)} of carbohydrates minus ${gstr(FIB)} of fiber.`, cites: cite(lr), faq: true });
 if (SUG != null && SUG >= MEANINGFUL) secs.push({ id: "sugar", h2: `How much sugar is in ${cfg.noun}?`, answer: `${cap(cfg.lead[2])} has ${gstr(SUG)} of sugar; 100 g has ${gstr(per100("269")!)}.`, cites: cite(lr), faq: true });
 if (FIB != null && FIB >= MEANINGFUL) secs.push({ id: "fiber", h2: `How much fiber is in ${cfg.noun}?`, answer: `${cap(cfg.lead[2])} has ${gstr(FIB)} of fiber${dvOf("291", FIB) != null ? ` (${dvOf("291", FIB)}% of the Daily Value)` : ""}; 100 g has ${gstr(per100("291")!)}.`, cites: cite(lr), faq: true });
+// "Is a banana good for you?": FDA label definitions only (see goodForYou in src/lib/nutrition.ts).
+if (!chainOf(food)) secs.push({ id: "good", h2: `Is ${cfg.noun} good for you?`, answer: goodForYou(lr, L.g, cfg.lead[2], L.kcal), cites: cite(lr), faq: true });
 // cooked vs raw, skin, varieties, versus other foods
 cfg.compare.forEach((cmp, i) => {
   const cells = cmp.rows.map(cell);
@@ -160,6 +164,7 @@ const description = answerDescription({
   name: titleCase(cfg.lc), kcal: L.kcal, carbs: nut(lr, "205", L.g), protein: nut(lr, "203", L.g), fat: nut(lr, "204", L.g), serving: leadServing, grams: L.g,
   sizes: sizeCells.filter((c) => !(c.r === lr && c.g === L.g)).map((c) => ({ label: c.label, grams: c.g, kcal: c.kcal })),
   per100: chainOf(food) ? null : kcalIn(lr, 100),
+  rich: [3, 2, 1].map((n) => richText(lr, L.g, n)),
 });
 const crumbs = chainHub
   ? [{ name: "Restaurants", href: nurl.restaurants() }, { name: chainHub.name, href: nurl.chain(chainHub) }, { name: food.name }]
