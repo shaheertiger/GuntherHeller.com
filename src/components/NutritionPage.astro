@@ -21,7 +21,7 @@ import Sources from "./article/Sources.astro";
 import {
   type NFood, ncat, hasCatPage, nurl, per, fmtN, val, lcName, cap, titleCase, MAIN, VITAMINS, MINERALS, OTHER, SOURCE_NAME, possessive, guideDate, chainOf,
   servings, commonServing, servingPhrase, servingWithGrams, kcalIn, pageTitle, pageH1, pageDescription, calorieRank, similarThree, pctDV, type NDef,
-  HUB_CHAINS, chainItems, macroSplit, nutrientDef,
+  HUB_CHAINS, chainItems, macroSplit, nutrientDef, sizeLabel,
 } from "../lib/nutrition";
 import { pillarOf, siblingsOf, foodAnchor, rankingLinks } from "../lib/cluster";
 import { foodDates } from "../lib/lastmod";
@@ -219,6 +219,12 @@ const jsonld = {
       </figure>
     )}
     <p class="food-answer">{lead}<sup class="cn"><a href={srcs[0].url} rel="nofollow noopener" title={srcs[0].name}>1</a></sup></p>
+    {!s0.perServing && S.length > 1 && (
+      <>
+        <p class="size-head">Calories by serving size</p>
+        <ul class="size-list">{S.map((x) => <li><b>{x.label === "100 g" ? "Per 100 g" : sizeLabel(x.label)}</b>{x.label !== "100 g" && ` (${+x.grams.toFixed(1)} g)`}: {kcalIn(food, x.grams)} calories</li>)}</ul>
+      </>
+    )}
     <p class="mt-3">{pillar
       ? <>{chainHub ? `The ${name} is one of the ${pillar.count} items` : `${cap(lname)} ${plural ? "are" : "is"} one of the ${pillar.count} foods`} in our guide to <a class="alink" href={pillar.href}>{pillar.anchor}</a>.</>
       : <>See <a class="alink" href={nurl.browse()}>calories by food group</a> for every food on this site.</>}

@@ -385,7 +385,13 @@ export function servings(f: NFood): Serving[] {
   const out: Serving[] = [];
   const one = singular(f);
   const named = (l: string) => WHOLE.test(l) || (one ? new RegExp(`\\b${one}s?\\b`, "i").test(l) : false);
-  const ordered = [...f.p].sort((a, b) => Number(named(b[0])) - Number(named(a[0])));
+  // Last word of a multi-word name, singular ("chicken nuggets" → "nugget"), so "1 nugget" counts as named.
+  const last = (f.name.toLowerCase().replace(/\(.*$/, "").trim().split(/[ ,]+/).at(-1) ?? "").replace(/ies$/, "y").replace(/([^s])s$/, "$1");
+  // Also first: one piece named after the food itself ("1 nugget" for chicken nuggets, "1 chop", "1 tail") when it is
+  // a single portion (10–120 g: not a bean, not a whole pie crust). Restaurant items keep their guide's order.
+  const pieceFirst = (l: string, g: number) => !chainOf(f) && last.length > 3 && g >= 10 && g <= 120 && new RegExp(`^1 (\\w+ )?${last}s?$`, "i").test(cleanServing(l));
+  const rank = ([l, g]: Portion) => (named(l) || pieceFirst(l, g) ? 0 : 1);
+  const ordered = [...f.p].sort((a, b) => rank(a) - rank(b));
   for (const [l, g, noWeight] of ordered) {
     if (noWeight || ODD_SERVING.test(l) || !g) continue;
     let label = cleanServing(l);
@@ -395,14 +401,19 @@ export function servings(f: NFood): Serving[] {
     else if (one && /^1 (fruit|whole|each|item)$/.test(label)) { label = `1 ${one}`; ofFood = false; }
     else if (one && new RegExp(`\\b${one}s?\\b`, "i").test(label)) ofFood = false;
     if (out.some((x) => x.label === label)) continue;
+    // Every size USDA lists (extra small → jumbo), as Bing's answers show them; other measures stop at 3.
+    if (out.length >= 3 && !(WHOLE.test(l) && out.length < 6)) break;
     out.push({ label, grams: g, ofFood });
-    if (out.length === 3) break;
   }
   out.push({ label: "100 g", grams: 100, ofFood: true });
   return out;
 }
 /** The serving a page leads with: the first household measure, else 100 g. */
-export const commonServing = (f: NFood) => servings(f)[0];
+export const commonServing = (f: NFood) => {
+  // Bing's answers quote the medium size ("a medium apple has 95 calories"), so lead with it when USDA has one.
+  const S = servings(f);
+  return S.find((s) => /\bmedium\b/i.test(s.label) && !/slice|piece/i.test(s.label) && s.grams <= 400) ?? S[0];
+};
 export const kcalIn = (f: NFood, grams: number) => Math.round(per(f.v.kcal, grams));
 /** "1 cup of cooked rice" / "1 egg" / "100 g of salmon". */
 export const servingPhrase = (f: NFood, s: Serving) => (s.perServing ? f.name : s.ofFood ? `${s.label} of ${lcName(f)}` : s.label);
@@ -415,10 +426,12 @@ const TITLE_MAX = 65;
  * "How Many Calories Are in an Egg? 72 Calories per 1 Large Egg". Too long → "… ? 72 per 1 large egg" →
  * "… ? (72 Calories)" → "{Name} Calories: 72" → the bare question. The H1 stays the question alone.
  */
-export function answerTitle(h1: string, kcal: number, serving: string | null) {
+export function answerTitle(h1: string, kcal: number, serving: string | null, sizeChart = false) {
   const name = h1.match(/^How Many Calories Are in (?:an? )?(.*)\?$/i)?.[1] ?? null;
   const s = serving ? serving.replace(/\s*\(.*?\)/g, "").replace(/,.*$/, "").trim() : null;
   const tries = [
+    // "How Many Calories in a Banana? 105 Calories + Size Chart": the hook Bing shows for foods sold by size.
+    ...(sizeChart ? [`${h1} ${kcal} Calories + Size Chart`] : []),
     ...(s ? [`${h1} ${kcal} Calories per ${titleCase(s).replace(/\b(\d+) G$/, "$1 g")}`, `${h1} ${kcal} per ${s}`] : []),
     `${h1} (${kcal} Calories)`,
     // Long names: keyword first, then the answer ("Applebee's Double Crunch Shrimp Calories: 1,030").
@@ -429,7 +442,36 @@ export function answerTitle(h1: string, kcal: number, serving: string | null) {
 }
 export function pageTitle(f: NFood) {
   const s = commonServing(f);
-  return answerTitle(pageH1(f), kcalIn(f, s.grams), s.perServing ? null : s.label);
+  return answerTitle(pageH1(f), kcalIn(f, s.grams), s.perServing ? null : s.label, hasSizeChart(servings(f)));
+}
+const SIZE_WORD = /\b(extra small|small|medium|large|extra large|jumbo)\b/i;
+/** A food sold by size (small / medium / large …): its page carries a size chart. */
+export const hasSizeChart = (S: { label: string }[]) => S.filter((x) => SIZE_WORD.test(x.label)).length >= 3;
+/** "1 small apple" → "Small apple"; "1 cup" → "1 cup". */
+export const sizeLabel = (label: string) => {
+  // USDA's "1 potato medium" → "medium potato"; "(2½ in)" asides go (the grams follow in brackets anyway).
+  const l = label.replace(/\s*\([^)]*\)/g, "").replace(/^(\d+ )?(\w+) (extra small|small|medium|large|extra large)$/i, (_m, n, w, z) => `${n ?? ""}${z} ${w}`.toLowerCase());
+  return cap(SIZE_WORD.test(l) ? l.replace(/^1 /, "") : l);
+};
+
+/**
+ * Meta description in the form Bing quotes word for word in its answers (nutriscan, Verywell):
+ * "Apple: 95 calories, 25 g carbs, 0.5 g protein and 0.3 g fat per 1 medium apple (182 g). Small apple (149 g): 77;
+ *  large apple (223 g): 116. Per 100 g: 52 calories." Parts drop from the end until it fits 160 characters.
+ */
+export function answerDescription(o: { name: string; kcal: number; carbs: number | null; protein: number | null; fat: number | null; serving: string; grams: number | null; sizes: { label: string; grams: number; kcal: number }[]; per100: number | null }) {
+  const m = (x: number | null, w: string) => (x == null ? null : `${fmtN(x, " g").replace(/^<0.1 g$/, "under 0.1 g")} ${w}`);
+  const macros = [m(o.carbs, "carbs"), m(o.protein, "protein"), m(o.fat, "fat")].filter(Boolean) as string[];
+  const head = `${o.name}: ${o.kcal} calories${macros.length ? `, ${macros.slice(0, -1).join(", ")}${macros.length > 1 ? " and " : ""}${macros.at(-1)}` : ""} per ${SIZE_WORD.test(o.serving) ? sizeLabel(o.serving).replace(/^(?=[A-Z])/, "1 ").replace(/^1 (\w)/, (_m, c) => `1 ${c.toLowerCase()}`) : o.serving}${o.grams ? ` (${+o.grams.toFixed(1)} g)` : ""}.`;
+  // Small and large first, as Bing's size answers read ("small (149 g): 77; large (223 g): 116").
+  const pri = (l: string) => (/^(1 )?small\b|\bsmall$/i.test(sizeLabel(l).toLowerCase()) ? 0 : /^(1 )?large\b|\blarge$/i.test(sizeLabel(l).toLowerCase()) ? 1 : SIZE_WORD.test(l) ? 2 : 3);
+  const sizes = [...o.sizes].sort((a, b) => pri(a.label) - pri(b.label)).map((x) => `${sizeLabel(x.label)} (${+x.grams.toFixed(1)} g): ${x.kcal}`);
+  const tail = o.per100 != null ? ` Per 100 g: ${o.per100} calories.` : "";
+  for (let n = sizes.length; n >= 0; n--) {
+    const t = `${head}${n ? ` ${sizes.slice(0, n).join("; ")}.` : ""}${tail}`;
+    if (t.length <= 160) return t;
+  }
+  return head.length <= 160 ? head : head.slice(0, 157).replace(/\s\S*$/, "") + "…";
 }
 /** H1: the question people type. */
 export const pageH1 = (f: NFood) => `How Many Calories Are in ${titleCase(f.name)}?`;
@@ -448,10 +490,14 @@ export function similarThree(f: NFood): NFood[] {
   return [...out, ...near].slice(0, 3);
 }
 export function pageDescription(f: NFood) {
-  const s = commonServing(f);
-  const g = (k: string) => fmtN(per(f.v[k] ?? 0, s.grams), " g").replace(/^<0.1 g$/, "under 0.1 g");
-  const hundred = s.grams === 100 || s.perServing ? "" : ` 100 g has ${kcalIn(f, 100)} calories.`;
-  return `${cap(servingPhrase(f, s))} has ${kcalIn(f, s.grams)} calories, ${g("203")} of protein, ${g("205")} of carbs and ${g("204")} of fat.${hundred} Serving sizes, vitamins and minerals from USDA data.`.slice(0, 300);
+  const s = commonServing(f), S = servings(f);
+  const g = (k: string) => (f.v[k] == null ? null : per(f.v[k]!, s.grams));
+  return answerDescription({
+    name: titleCase(f.name), kcal: kcalIn(f, s.grams), carbs: g("205"), protein: g("203"), fat: g("204"),
+    serving: s.perServing ? s.label : s.label === "100 g" ? "100 g" : s.label, grams: s.perServing || s.label === "100 g" ? null : s.grams,
+    sizes: S.filter((x) => x.label !== s.label && x.label !== "100 g" && !x.perServing).map((x) => ({ label: x.label, grams: x.grams, kcal: kcalIn(f, x.grams) })),
+    per100: s.grams === 100 || s.perServing ? null : kcalIn(f, 100),
+  });
 }
 
 /* ---------------------------------------------------------------- rankings ("foods high in …") */

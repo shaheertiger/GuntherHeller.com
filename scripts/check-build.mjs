@@ -180,7 +180,8 @@ for (const rel of calPages) {
   if (uniq.size < STRUCT.unique) err(`${rel}: ${uniq.size} unique internal links in the article (Bing structure needs ${STRUCT.unique}+)`);
   if (para.size < STRUCT.para) err(`${rel}: ${para.size} internal links inside sentences (Bing structure needs ${STRUCT.para}+)`);
   const hub = art.match(/href="(\/(?:food|restaurants)\/[a-z0-9-]*\/?)"/)?.[1];
-  const before = hub ? text(art.slice(0, art.indexOf(`href="${hub}"`))).split(" ").length : Infinity;
+  // Words of body text before the hub link (the "In This Article" jump list is navigation, not counted).
+  const before = hub ? text(art.slice(0, art.indexOf(`href="${hub}"`)).replace(/<nav[\s\S]*?<\/nav>/g, " ")).split(" ").length : Infinity;
   if (before > 200) err(`${rel}: no hub link in the first 200 words`);
   if (!/<h2[^>]*>1\. /.test(art)) err(`${rel}: H2s are not numbered`);
   const t = html.match(/<title>(.*?)<\/title>/)?.[1] ?? "";

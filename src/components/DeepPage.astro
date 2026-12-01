@@ -15,7 +15,7 @@ import Helpful from "./article/Helpful.astro";
 import Sources from "./article/Sources.astro";
 import {
   type NFood, ncat, hasCatPage, nurl, nfood, record, per, fmtN, val, cap, MAIN, VITAMINS, MINERALS, SOURCE_NAME, possessive, chainOf, titleCase,
-  calorieRank, pctDV, kcalIn, commonServing, HUB_CHAINS, chainItems, NFOODS, type NDef, answerTitle, macroSplit,
+  calorieRank, pctDV, kcalIn, commonServing, HUB_CHAINS, chainItems, NFOODS, type NDef, answerTitle, macroSplit, answerDescription, hasSizeChart, sizeLabel,
 } from "../lib/nutrition";
 import { pillarOf, siblingsOf, foodAnchor, rankingLinks } from "../lib/cluster";
 import { foodDates } from "../lib/lastmod";
@@ -155,7 +155,12 @@ const fmtDate = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateString
 
 /* ---------------------------------------------------------------- head */
 // <title> = the H1 question, word for word (set below, once the H1 is title-cased).
-const description = `${lead} Calories for every size, per 100 g, protein, carbs, sugar and fiber, from USDA FoodData Central.`.slice(0, 300);
+const leadServing = cfg.lead[2].replace(/^an? /i, "1 ");
+const description = answerDescription({
+  name: titleCase(cfg.lc), kcal: L.kcal, carbs: nut(lr, "205", L.g), protein: nut(lr, "203", L.g), fat: nut(lr, "204", L.g), serving: leadServing, grams: L.g,
+  sizes: sizeCells.filter((c) => !(c.r === lr && c.g === L.g)).map((c) => ({ label: c.label, grams: c.g, kcal: c.kcal })),
+  per100: chainOf(food) ? null : kcalIn(lr, 100),
+});
 const crumbs = chainHub
   ? [{ name: "Restaurants", href: nurl.restaurants() }, { name: chainHub.name, href: nurl.chain(chainHub) }, { name: food.name }]
   : [{ name: "Foods", href: nurl.browse() }, ...(hasCatPage(cat.slug) ? [{ name: cat.name, href: nurl.cat(cat.slug) }] : []), { name: food.name }];
@@ -174,7 +179,7 @@ const nDV = srcs.length;
 /** H1 in title case, like the reference article ("How Many Calories Are in an Egg?"). */
 const tc = (t: string) => titleCase(t).replace(/\b(An|Vs|Per)\b(?!$)/g, (w) => w.toLowerCase());
 const h1 = tc(cfg.h1);
-const title = answerTitle(h1, L.kcal, cfg.lead[2].replace(/^an? /i, "1 "));
+const title = answerTitle(h1, L.kcal, leadServing, hasSizeChart(sizeCells.map((c) => ({ label: c.label }))));
 const dek = `Calories for every size and serving of ${cfg.lc}, with protein, carbs, sugar, fiber and the full nutrition facts label.`;
 // Numbered H2s ("1. … 2. …"), then the unnumbered closing blocks, as on the Bing-winning pages.
 const order = ["tldr", ...secs.map((x) => x.id), ...(label.length ? ["facts"] : []), ...(micros.length ? ["vit"] : []), "cmp"];
@@ -223,6 +228,8 @@ const jsonld = {
       ? <>{cap(cfg.lc)} {chainHub ? `is one of the ${pillar.count} items` : `is one of the ${pillar.count} foods`} in our guide to <a class="alink" href={pillar.href}>{pillar.anchor}</a>.</>
       : <>See <a class="alink" href={nurl.browse()}>calories by food group</a> for every food on this site.</>}
       {introLinks.length > 0 && <> Closest in calories {kUnit}: {introLinks.map((x, i) => <>{i > 0 && (i === introLinks.length - 1 ? " and " : ", ")}<a class="alink" href={nurl.food(x)}>{foodAnchor(x)}</a> ({kOf(x)})</>)}.</>}</p>
+    <p class="size-head">Calories by size</p>
+    <ul class="size-list">{tldr.map((c) => <li><b>{c.label === "100 g" ? "Per 100 g" : sizeLabel(c.label)}</b>{c.label !== "100 g" && ` (${+c.g.toFixed(1)} g)`}: {c.kcal} calories</li>)}</ul>
 
 
     <section class="block-sec" aria-labelledby="tldr-h">
