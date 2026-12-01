@@ -41,7 +41,8 @@ const lname = lcName(food);
 const chain = chainOf(food);
 const dates = foodDates(food);
 /** "eggs" are plural, "cooked rice" is not: FoodKeeper's flag where we have it, else the name's last word. */
-const plural = food.storage && getFood(food.storage) ? !!getFood(food.storage)!.plural : /[^s]s$/i.test(food.name.split(/[ ,(]/)[0]);
+// Restaurant items read by their last word ("McDonald's Big Mac" is singular, "Applebee's Mozzarella Sticks" plural).
+const plural = food.storage && getFood(food.storage) ? !!getFood(food.storage)!.plural : chain ? /[^s's]s$/i.test(food.name.replace(/\s*\(.*$/, "").split(" ").at(-1) ?? "") : /[^s]s$/i.test(food.name.split(/[ ,(]/)[0]);
 const Is = plural ? "Are" : "Is", does = plural ? "do" : "does", verbS = (v: string) => (plural ? v : `${v}s`);
 const catPage = hasCatPage(cat.slug);
 const chainHub = chain && HUB_CHAINS.some((c) => c.slug === chain.slug) ? chain : null;
@@ -117,11 +118,18 @@ const micros = [...VITAMINS, ...MINERALS].filter((d) => d.unit !== "IU" && !inLa
 /* ---------------------------------------------------------------- 5. questions (answers computed from the numbers) */
 const sp = servingPhrase(food, s0);
 const q: [string, string][] = [];
+// Question wording from Bing's related searches (seo/bing-keywords.md): "does avocado have protein", "do sweet potatoes
+// have fiber". Each answer gives the amount and the FDA's verdict (20%+ DV = high, 10–19% = good source).
+const Do = plural ? "Do" : "Does";
+const fdaVerdict = (pct: number | null) => pct == null ? "" : pct >= 20 ? ` That is ${pct}% of the Daily Value, which the FDA counts as high (20% or more).` : pct >= 10 ? ` That is ${pct}% of the Daily Value, a good source by the FDA's definition (10–19%).` : ` That is ${pct}% of the Daily Value, under the FDA's 10% bar for a good source.`;
 if (has("203")) {
   const pg = per(v100("203")!, g0), pct = pctDV(pg, MAIN.find((d) => d.k === "203"));
   const share = kcal0 > 0 ? Math.round(((pg * 4) / kcal0) * 100) : null;
-  const verdict = pct == null ? "" : pct >= 20 ? `Yes. That is ${pct}% of the Daily Value, which the FDA counts as high (20% or more).` : pct >= 10 ? `It is a good source: ${pct}% of the Daily Value (the FDA's bar for "good source" is 10–19%).` : `No. That is ${pct}% of the Daily Value, under the FDA's 10% bar for a good source.`;
-  q.push([`${Is} ${lname} high in protein?`, pg === 0 ? `No. ${cap(sp)} has no protein.` : `${cap(sp)} has ${fmtN(pg, " g")} of protein${share != null && share > 0 && share <= 100 ? `, about ${share}% of its calories` : ""}. ${verdict}`.trim()]);
+  q.push([`${Do} ${lname} have protein?`, pg === 0 ? `No. ${cap(sp)} has no protein.` : `Yes: ${sp} has ${fmtN(pg, " g")} of protein${share != null && share > 0 && share <= 100 ? `, about ${share}% of its calories` : ""}.${fdaVerdict(pct)}`]);
+}
+if (has("291") && per(v100("291")!, g0) >= 0.5) {
+  const fg = per(v100("291")!, g0), pct = pctDV(fg, MAIN.find((d) => d.k === "291"));
+  q.push([`${Do} ${lname} have fiber?`, fg === 0 ? `No. ${cap(sp)} has no fiber.` : `Yes: ${sp} has ${fmtN(fg, " g")} of fiber.${fdaVerdict(pct)}`]);
 }
 if (has("205")) {
   const c = per(v100("205")!, g0), fib = has("291") ? per(v100("291")!, g0) : null, sug = has("269") ? per(v100("269")!, g0) : null;
