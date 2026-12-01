@@ -60,6 +60,12 @@ Page names: `readableName()` in `src/lib/nutrition.ts` turns USDA record names i
 ("Chicken, broilers or fryers, breast, meat only, cooked, roasted" → "Chicken breast (cooked, roasted)"). Slugs never change.
 Titles read "{Food} Calories and Nutrition Facts ({n} Calories per {serving})".
 
+### Bing structure (1 Dec 2026)
+Calorie pages follow the article structure and interlinking of thehonestreviewers.com's top Bing pages: the answer
+in the title, the pillar linked in the first 200 words, numbered H2s, 6+ in-sentence sibling links, "Everything Else
+About {cluster}", Related Guides and The Bottom Line (`src/lib/cluster.ts`). `scripts/check-build.mjs` enforces the
+link targets. See `seo/BING-STRUCTURE.md`.
+
 ### People and review
 `src/lib/people.ts` holds the nutrition reviewer (Karman Meyer, RDN, LDN), shown on `/authors/karman-meyer/`, in every
 byline and as Person structured data. `data/reviewed.json` records reviews: set `site` to the date she finished

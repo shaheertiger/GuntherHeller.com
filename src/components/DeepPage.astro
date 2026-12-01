@@ -15,8 +15,9 @@ import Helpful from "./article/Helpful.astro";
 import Sources from "./article/Sources.astro";
 import {
   type NFood, ncat, hasCatPage, nurl, nfood, record, per, fmtN, val, cap, MAIN, VITAMINS, MINERALS, SOURCE_NAME, possessive, chainOf, titleCase,
-  calorieRank, pctDV, kcalIn, commonServing, HUB_CHAINS, chainItems, NFOODS, type NDef,
+  calorieRank, pctDV, kcalIn, commonServing, HUB_CHAINS, chainItems, NFOODS, type NDef, answerTitle, macroSplit, answerDescription, hasSizeChart, sizeLabel,
 } from "../lib/nutrition";
+import { pillarOf, siblingsOf, foodAnchor, rankingLinks } from "../lib/cluster";
 import { foodDates } from "../lib/lastmod";
 import { ORG_ARTICLE, breadcrumbLd, articleLd } from "../lib/schema";
 import { SITE, abs, reportHref } from "../lib/site";
@@ -133,6 +134,20 @@ if (chainHub) {
 }
 const linkable = (r: NFood) => (nfood(r.slug) && r.slug !== food.slug ? nurl.food(r) : null);
 
+/* ---------------------------------------------------------------- cluster links (seo/BING-STRUCTURE.md) */
+const pillar = pillarOf(food);
+const sib = siblingsOf(food, 26, sims);
+const kOf = (x: NFood) => (chainHub ? kcalIn(x, commonServing(x).grams) : Math.round(x.v.kcal));
+const kUnit = chainHub ? "per serving" : "per 100 g";
+const introLinks = sib.slice(0, 3).map((x) => x.food);
+// "Close swap" links stay inside the cluster; a small cluster falls back to the topical top-up.
+const inSib = sib.filter((x) => x.inCluster);
+const bottomLinks = (inSib.length >= 6 ? inSib.slice(3, 6) : [...inSib.slice(3), ...sib.filter((x) => !x.inCluster)].slice(0, 3)).map((x) => x.food);
+const everyIn = sib.filter((x) => x.inCluster).map((x) => x.food);
+const everyOut = sib.filter((x) => !x.inCluster).map((x) => x.food);
+const ranks = rankingLinks(food).slice(0, 6);
+const split = macroSplit(lr);
+
 /* ---------------------------------------------------------------- 7. reviewer: only a per-page review not older than the content */
 const checked = reviewedPageOn(path);
 const showChecked = checked && checked >= dates.modified ? checked : null;
@@ -140,7 +155,12 @@ const fmtDate = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateString
 
 /* ---------------------------------------------------------------- head */
 // <title> = the H1 question, word for word (set below, once the H1 is title-cased).
-const description = `${lead} Calories for every size, per 100 g, protein, carbs, sugar and fiber, from USDA FoodData Central.`.slice(0, 300);
+const leadServing = cfg.lead[2].replace(/^an? /i, "1 ");
+const description = answerDescription({
+  name: titleCase(cfg.lc), kcal: L.kcal, carbs: nut(lr, "205", L.g), protein: nut(lr, "203", L.g), fat: nut(lr, "204", L.g), serving: leadServing, grams: L.g,
+  sizes: sizeCells.filter((c) => !(c.r === lr && c.g === L.g)).map((c) => ({ label: c.label, grams: c.g, kcal: c.kcal })),
+  per100: chainOf(food) ? null : kcalIn(lr, 100),
+});
 const crumbs = chainHub
   ? [{ name: "Restaurants", href: nurl.restaurants() }, { name: chainHub.name, href: nurl.chain(chainHub) }, { name: food.name }]
   : [{ name: "Foods", href: nurl.browse() }, ...(hasCatPage(cat.slug) ? [{ name: cat.name, href: nurl.cat(cat.slug) }] : []), { name: food.name }];
@@ -159,9 +179,22 @@ const nDV = srcs.length;
 /** H1 in title case, like the reference article ("How Many Calories Are in an Egg?"). */
 const tc = (t: string) => titleCase(t).replace(/\b(An|Vs|Per)\b(?!$)/g, (w) => w.toLowerCase());
 const h1 = tc(cfg.h1);
-const title = h1;
+const title = answerTitle(h1, L.kcal, leadServing, hasSizeChart(sizeCells.map((c) => ({ label: c.label }))));
 const dek = `Calories for every size and serving of ${cfg.lc}, with protein, carbs, sugar, fiber and the full nutrition facts label.`;
-const toc: [string, string][] = [["tldr-h", "Calories at a Glance"], ...secs.map((x) => [`${x.id}-h`, tc(x.h2).replace(/\?$/, "")] as [string, string]), ...(label.length ? [["facts-h", "Nutrition Facts"] as [string, string]] : []), ["cmp-h", "How It Compares"]];
+// Numbered H2s ("1. … 2. …"), then the unnumbered closing blocks, as on the Bing-winning pages.
+const order = ["tldr", ...secs.map((x) => x.id), ...(label.length ? ["facts"] : []), ...(micros.length ? ["vit"] : []), "cmp"];
+const no = (id: string) => `${order.indexOf(id) + 1}. `;
+const allName = pillar ? titleCase(pillar.name) : "Similar Foods";
+const toc: [string, string][] = [
+  ["tldr-h", `${no("tldr")}Calories at a Glance`],
+  ...secs.map((x) => [`${x.id}-h`, `${no(x.id)}${tc(x.h2).replace(/\?$/, "")}`] as [string, string]),
+  ...(label.length ? [["facts-h", `${no("facts")}Nutrition Facts`] as [string, string]] : []),
+  ...(micros.length ? [["vit-h", `${no("vit")}Vitamins and Minerals`] as [string, string]] : []),
+  ["cmp-h", `${no("cmp")}How It Compares`],
+  ["all-h", `Everything Else About ${allName}`],
+  ["rel-h", "Related Guides"],
+  ["end-h", "The Bottom Line"],
+];
 const jsonld = {
   "@context": "https://schema.org",
   "@graph": [
@@ -191,10 +224,16 @@ const jsonld = {
       </figure>
     )}
     <p class="food-answer">{lead}<sup class="cn">{[lr].map((r, i) => <>{i > 0 && ","}<a href={fdcUrl(r)} rel="nofollow noopener" title={fdcName(r)}>{nOf(r)}</a></>)}</sup></p>
+    <p class="mt-3">{pillar
+      ? <>{cap(cfg.lc)} {chainHub ? `is one of the ${pillar.count} items` : `is one of the ${pillar.count} foods`} in our guide to <a class="alink" href={pillar.href}>{pillar.anchor}</a>.</>
+      : <>See <a class="alink" href={nurl.browse()}>calories by food group</a> for every food on this site.</>}
+      {introLinks.length > 0 && <> Closest in calories {kUnit}: {introLinks.map((x, i) => <>{i > 0 && (i === introLinks.length - 1 ? " and " : ", ")}<a class="alink" href={nurl.food(x)}>{foodAnchor(x)}</a> ({kOf(x)})</>)}.</>}</p>
+    <p class="size-head">Calories by size</p>
+    <ul class="size-list">{tldr.map((c) => <li><b>{c.label === "100 g" ? "Per 100 g" : sizeLabel(c.label)}</b>{c.label !== "100 g" && ` (${+c.g.toFixed(1)} g)`}: {c.kcal} calories</li>)}</ul>
 
 
     <section class="block-sec" aria-labelledby="tldr-h">
-      <h2 id="tldr-h">{titleCase(cfg.lc)} Calories at a Glance</h2>
+      <h2 id="tldr-h">{no("tldr")}{titleCase(cfg.lc)} Calories at a Glance</h2>
       <div class="tscroll mt-3">
         <table class="dtable serv-table">
           <caption class="vh">Calories and macros for every common serving</caption>
@@ -208,7 +247,7 @@ const jsonld = {
 
     {secs.map((s) => (
       <section class="block-sec" aria-labelledby={`${s.id}-h`}>
-        <h2 id={`${s.id}-h`}>{tc(s.h2)}</h2>
+        <h2 id={`${s.id}-h`}>{no(s.id)}{tc(s.h2)}</h2>
         <p class="mt-3">{s.answer}<sup class="cn">{s.cites.map((r, i) => <>{i > 0 && ","}<a href={fdcUrl(r)} rel="nofollow noopener" title={fdcName(r)}>{nOf(r)}</a></>)}</sup></p>
         {s.rows && s.rows.length > 1 && s.id !== "sizes" && (
           <ul class="cmp-list">
@@ -220,7 +259,7 @@ const jsonld = {
 
     {label.length > 0 && (
       <section class="block-sec" aria-labelledby="facts-h">
-        <h2 id="facts-h">{titleCase(cfg.lc)} Nutrition Facts</h2>
+        <h2 id="facts-h">{no("facts")}{titleCase(cfg.lc)} Nutrition Facts</h2>
         <div class="nf-label mt-3">
           <p class="nf-serving">Serving size {cfg.lead[2].replace(/^an? /, "1 ")} ({+L.g.toFixed(1)} g)</p>
           <p class="nf-kcal"><span>Calories</span><b>{L.kcal}</b></p>
@@ -236,7 +275,7 @@ const jsonld = {
 
     {micros.length > 0 && (
       <section class="block-sec" aria-labelledby="vit-h">
-        <h2 id="vit-h">What Vitamins and Minerals Are in {titleCase(cfg.noun)}?</h2>
+        <h2 id="vit-h">{no("vit")}What Vitamins and Minerals Are in {tc(cfg.noun)}?</h2>
         <p class="mt-3">{cap(cfg.lead[2])} has {andList([...micros].filter((d) => d.dv).sort((x, y) => (nut(lr, y.k, L.g)! / y.dv!) - (nut(lr, x.k, L.g)! / x.dv!)).slice(0, 3).map((d) => `${fmtN(nut(lr, d.k, L.g), d.unit === "µg" ? " µg" : ` ${d.unit}`)} of ${d.name.replace(/ \(.*\)$/, "").replace(/^Vitamin/, "vitamin").replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())} (${dvCell(d)} DV)`))}.<sup class="cn">{[lr].map((r, i) => <>{i > 0 && ","}<a href={fdcUrl(r)} rel="nofollow noopener" title={fdcName(r)}>{nOf(r)}</a></>)}</sup></p>
         <div class="tscroll mt-3">
           <table class="dtable ntab">
@@ -249,13 +288,36 @@ const jsonld = {
     )}
 
     <section class="block-sec" aria-labelledby="cmp-h">
-      <h2 id="cmp-h">How Does It Compare?</h2>
+      <h2 id="cmp-h">{no("cmp")}How Does It Compare?</h2>
       <p class="mt-3">{compareText}</p>
       {sims.length > 0 && (
         <ul class="cmp-list">
           {sims.map((x) => { const sx = commonServing(x); return <li><a href={nurl.food(x)}>{x.name}</a><span>{sx.perServing ? `${kcalIn(x, sx.grams)} cal per ${sx.label}` : `${Math.round(x.v.kcal)} cal per 100 g${sx.label !== "100 g" ? ` · ${kcalIn(x, sx.grams)} per ${sx.label}` : ""}`}</span></li>; })}
         </ul>
       )}
+    </section>
+
+    <section class="block-sec" aria-labelledby="all-h">
+      <h2 id="all-h">Everything Else About {allName}</h2>
+      {everyIn.length > 0 && (
+        <ul class="cmp-list">{everyIn.map((x) => <li><a href={nurl.food(x)}>{cap(foodAnchor(x))}</a><span>{kOf(x)} cal {kUnit}</span></li>)}</ul>
+      )}
+      {everyOut.length > 0 && (
+        <>
+          <h3 class="mt-5">Similar Foods from Other Groups</h3>
+          <ul class="cmp-list">{everyOut.map((x) => <li><a href={nurl.food(x)}>{cap(foodAnchor(x))}</a><span>{kOf(x)} cal {kUnit}</span></li>)}</ul>
+        </>
+      )}
+    </section>
+
+    <section class="block-sec" aria-labelledby="rel-h">
+      <h2 id="rel-h">Related Guides</h2>
+      <p class="mt-3">{ranks.length > 0 && <>{cap(cfg.lc)} {ranks.length === 1 ? "is on one" : `is on ${ranks.length}`} of our nutrient rankings: {ranks.map((r, i) => <>{i > 0 && (i === ranks.length - 1 ? " and " : ", ")}<a class="alink" href={r.href}>{r.anchor}</a> (#{r.pos} of 100)</>)}. </>}Browse <a class="alink" href={nurl.browse()}>calories by food group</a>{chainHub ? <> or <a class="alink" href={nurl.restaurants()}>restaurant calories</a></> : ""}.</p>
+    </section>
+
+    <section class="block-sec" aria-labelledby="end-h">
+      <h2 id="end-h">The Bottom Line</h2>
+      <p class="mt-3">{cap(cfg.lead[2])} has {L.kcal} calories.{L.kcal > 0 && split.carbs + split.fat + split.protein > 0 ? ` ${split.carbs}% of those calories come from carbs, ${split.fat}% from fat and ${split.protein}% from protein.` : ""}{bottomLinks.length > 0 && <> For a close swap, compare {bottomLinks.map((x, i) => <>{i > 0 && (i === bottomLinks.length - 1 ? " and " : ", ")}<a class="alink" href={nurl.food(x)}>{foodAnchor(x)}</a></>)}{pillar && <>, or see every food in <a class="alink" href={pillar.href}>{pillar.anchor}</a></>}.</>}</p>
     </section>
 
     <Contributor path={path} updated={dates.modified} />
