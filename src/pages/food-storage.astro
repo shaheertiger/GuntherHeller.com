@@ -1,0 +1,29 @@
+---
+/** Hub for the revived shelf-life pages (src/lib/revived.ts), grouped by language and food category. */
+import Prose from "../layouts/Prose.astro";
+import { REVIVED, HUB, LANG_NAME, HTML_LANG, foodOf, labelOf, categoryName, type Lang, type RevivedPage } from "../lib/revived";
+
+const LANGS: Lang[] = ["en", "de", "es", "fr", "pt-br"];
+const groups = LANGS.map((lang) => {
+  const pages = REVIVED.filter((p) => p.lang === lang);
+  const cats = new Map<string, RevivedPage[]>();
+  for (const p of pages) { const c = foodOf(p).category; cats.set(c, [...(cats.get(c) ?? []), p]); }
+  const ordered = [...cats.entries()].map(([c, list]) => [categoryName(lang, c), list.sort((a, b) => labelOf(a).localeCompare(labelOf(b), HTML_LANG[lang]))] as const).sort((a, b) => a[0].localeCompare(b[0], HTML_LANG[lang]));
+  return { lang, count: pages.length, cats: ordered };
+}).filter((g) => g.count);
+---
+<Prose title="Food Storage Guides: How Long Food Lasts, Freezing and Spoilage | Gunther Heller" h1="Food storage guides" path={HUB}
+  description="How long food lasts in the fridge, freezer and pantry, whether it freezes, and how to tell it has gone bad. USDA FoodKeeper times, in English, German, Spanish, French and Portuguese."
+  lead="How long common foods last in the fridge, freezer and pantry, how to tell they have gone bad, and whether they freeze. Every time comes from USDA FoodKeeper.">
+  {groups.map((g) => (
+    <section lang={HTML_LANG[g.lang]}>
+      <h2>{LANG_NAME[g.lang]}</h2>
+      {g.cats.map(([name, list]) => (
+        <>
+          <h3>{name}</h3>
+          <ul>{list.map((p) => <li><a href={p.path}>{labelOf(p)}</a></li>)}</ul>
+        </>
+      ))}
+    </section>
+  ))}
+</Prose>

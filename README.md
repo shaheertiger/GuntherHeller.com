@@ -73,6 +73,24 @@ reviewing the whole site, or list individual `pages` (path → date). Only then 
 and carry `reviewedBy`/`lastReviewed`; `scripts/check-build.mjs` fails the build if a page claims a review that file does not list.
 Trust pages: `/editorial-policy/`, `/contact/`, `/about/`, `/methodology/`.
 
+## Revived shelf-life pages (Dec 2026)
+
+Bing kept ranking the old storage URLs after the rebuild (positions 1–10 for "wie lange hält mürbeteig im kühlschrank",
+"combien de temps se conserve un chapon", "does pozole go bad"…). Those URLs are built again, at their old paths, in
+the current design:
+
+```bash
+node scripts/build-revived.mjs seo/bing-keywords-2026-12-21.csv   # Bing Webmaster "Keyword report" export(s) → data/revived.json
+node scripts/build-redirects.mjs                                    # revived URLs no longer 301
+npm run build
+```
+
+`scripts/build-revived.mjs` matches each query to a food and language (`seo/revived-overrides.json` fixes misses;
+null = not a storage query), and lists every old URL of that food in that language (English: each question page the old
+site had). New reports only add pages. Pages: `src/components/RevivedPage.astro` via `src/pages/[slug].astro` and
+`src/pages/[lang]/[slug].astro`; copy from `src/lib/content.ts` (English) and `data/i18n/` (de/es/fr/pt-br, restored
+from the old site); hub `/food-storage/`; sitemap `sitemap-storage.xml`; hreflang between languages of the same food.
+
 ## Old URLs (Nov 2026 rebuild)
 
 `seo/old-urls.json` lists every URL of the previous food-storage site (English and es/de/fr/pt-br).

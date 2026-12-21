@@ -7,6 +7,7 @@
  *   food storage pages (EN + es/de/fr/pt-br) → /calories/{slug}/ (#freeze, #bad, #leftout for the question pages)
  *   old category hubs                         → the matching /food/{category}/
  *   anything with no counterpart              → no entry; the catch-all route sends it to / with a 301
+ *   revived shelf-life pages (data/revived.json) → no entry: they are built again at their old URL
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -28,8 +29,10 @@ const STATIC = {
   "/es/alimentos/": "/food/", "/de/lebensmittel/": "/food/", "/fr/aliments/": "/food/", "/pt-br/alimentos/": "/food/",
 };
 
+const revived = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, "data/revived.json"), "utf8")).pages.map((p) => p.path));
 const out = [];
 for (const [src, [type, slug]] of Object.entries(old)) {
+  if (revived.has(src)) continue;
   let dest = null;
   if (type === "food" && pages.has(slug)) {
     const anchor = src.startsWith("/can-you-freeze-") ? "#freeze" : /^\/does-.+-go-bad\/$/.test(src) ? "#bad" : src.endsWith("-left-out-overnight/") ? "#leftout" : "";
