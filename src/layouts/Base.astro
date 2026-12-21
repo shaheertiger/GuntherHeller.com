@@ -15,8 +15,13 @@ interface Props {
   ogImage?: { src: string; w: number; h: number; alt: string };
   /** Article pages: dates and section for the article:* Open Graph tags. */
   article?: { published: string; modified: string; section?: string };
+  /** Page language (revived storage pages in German, Spanish, French, Portuguese). */
+  lang?: string;
+  ogLocale?: string;
+  /** hreflang cluster: the same page in other languages, as site paths. */
+  alternates?: { lang: string; href: string }[];
 }
-const { title, description, path, jsonld, noindex = false, ogType = "website", ogImage, article } = Astro.props;
+const { title, description, path, jsonld, noindex = false, ogType = "website", ogImage, article, lang = "en", ogLocale = "en_US", alternates = [] } = Astro.props;
 const gsv = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
 const bsv = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
 const canonical = abs(path);
@@ -24,7 +29,7 @@ const og = abs(ogImage?.src ?? SITE.ogImage);
 const ld: any[] = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <!-- Google tag (GTM-KMS824N3) -->
@@ -42,6 +47,7 @@ const ld: any[] = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
     <meta name="description" content={description} />
     <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1"} />
     <link rel="canonical" href={canonical} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={abs(a.href)} />)}
     <link rel="preload" href="/fonts/dm-sans-latin-opsz.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -52,7 +58,7 @@ const ld: any[] = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
     {gsv && path === "/" && <meta name="google-site-verification" content={gsv} />}
     {bsv && path === "/" && <meta name="msvalidate.01" content={bsv} />}
     <meta property="og:site_name" content={SITE.name} />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale" content={ogLocale} />
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

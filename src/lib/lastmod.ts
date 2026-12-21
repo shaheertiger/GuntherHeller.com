@@ -3,6 +3,7 @@
  * <lastmod>, Article datePublished/dateModified and the byline's "Updated" date. Template changes never move them.
  */
 import raw from "../../data/lastmod.json";
+import REV from "../../data/revived.json";
 import { NFOODS, ncat, foodsInCat, ranked, RANKINGS, HUB_CHAINS, chainItems, chainOf, type NFood } from "./nutrition";
 
 const DATA = raw as { pages: Record<string, string>; foods: Record<string, { published: string; modified: string }> };
@@ -16,7 +17,10 @@ export const foodDates = (f: { slug: string }) => {
 const foodsModified = (list: NFood[]) => newest(list.map((f) => foodDates(f).modified));
 
 /** lastmod of any built, indexable path. */
+const REVIVED_PATHS = new Set(["/food-storage/", ...(REV as { pages: { path: string }[] }).pages.map((p) => p.path)]);
+
 export function lastmodOf(path: string): string {
+  if (REVIVED_PATHS.has(path)) return (REV as { updated: string }).updated;
   if (path.startsWith("/calories/")) return foodDates({ slug: path.split("/")[2] }).modified;
   if (DATA.pages[path]) return DATA.pages[path];
   if (path === "/" || path === "/food/") return foodsModified(NFOODS);

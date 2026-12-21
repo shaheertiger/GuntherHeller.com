@@ -1,0 +1,227 @@
+---
+/**
+ * One revived shelf-life page (src/lib/revived.ts): an English question page (how long / go bad / freeze / left out)
+ * or a localised food page (/de/, /es/, /fr/, /pt-br/). Numbers from USDA FoodKeeper (data/foods.json).
+ */
+import Base from "../layouts/Base.astro";
+import Breadcrumb from "./Breadcrumb.astro";
+import { ORG, breadcrumbLd, faqLd } from "../lib/schema";
+import { abs } from "../lib/site";
+import {
+  type RevivedPage, foodOf, enCopy, foodCopyL, methodsL, freezeL, leftOutL, faqL, LOCALES, EXTRA, HUB, REVIVED_UPDATED, HTML_LANG, OG_LOCALE,
+  alternatesOf, revivedAt, siblingsOf, relatedOf, labelOf, nutritionHref, monthYear, sub, ft, categoryName, groupOf,
+  freezeVerdict, freezeStepsFor, leftOutFor, datesFor, storeTipsFor, signsFor, thawVariantFor, methodsFor, moldRuleFor, badScenariosFor, modifierQA, SITE,
+} from "../lib/revived";
+import { lc, cap1, titleCase } from "../lib/data";
+
+interface Props { page: RevivedPage }
+const { page } = Astro.props;
+const f = foodOf(page);
+const lang = page.lang;
+const X = EXTRA[lang];
+const en = lang === "en";
+const L = en ? null : LOCALES[lang];
+const path = page.path;
+const updated = monthYear(lang, REVIVED_UPDATED);
+const checked = monthYear(lang, SITE.verifiedISO);
+const g = groupOf(f);
+
+// Copy
+const C = en ? enCopy(f, page.variant) : foodCopyL(L!, f);
+const { h1, title, description, quote } = C;
+const faq: [string, string][] = en ? (C as ReturnType<typeof enCopy>).faq : [...faqL(L!, f)];
+const foodName = en ? lc(f) : ft(L!, f).q;
+const FoodName = en ? f.name : ft(L!, f).n;
+
+// Sections
+const rows = en ? methodsFor(f).map(({ method, duration, temp, note }) => ({ method, duration, temp, note })) : methodsL(L!, f);
+const H = en
+  ? { methods: `How long ${foodName} ${f.plural ? "last" : "lasts"}, by storage method`, th: ["Storage", "How long", "Temperature", "Notes"], signs: `How to tell if ${foodName} ${f.plural ? "have" : "has"} gone bad`, freeze: `Can you freeze ${foodName}?`, leftOut: `${cap1(foodName)} left out overnight`, store: `How to store ${foodName}`, faq: "Frequently asked questions" }
+  : { methods: L!.s.food.hMethods, th: [L!.s.food.thMethod, L!.s.food.thDuration, L!.s.food.thTemp, L!.s.food.thNotes], signs: L!.s.food.hSigns, freeze: sub(L!.s.food.hFreeze, { o: ft(L!, f).o }), leftOut: L!.s.food.hLeftOut, store: L!.s.food.hStore, faq: L!.s.food.hFaq };
+const signs: [string, string][] = en ? signsFor(f).map((s) => [s.title, s.text]) : (L!.s.signs[g] as [string, string][]);
+const fz = en ? { ...freezeVerdict(f), steps: freezeStepsFor(f) } : freezeL(L!, f);
+const lo = en ? leftOutFor(f) : leftOutL(L!, f);
+const store: string[] = en ? storeTipsFor(f) : (L!.s.store[g] as string[]);
+const chip = (tone: string) => (tone === "yes" || tone === "keep" ? "chip-yes" : tone === "no" || tone === "discard" ? "chip-no" : "chip-caution");
+const v = page.variant;
+const show = {
+  table: true,
+  signs: !en || v === "food" || v === "bad",
+  freeze: !en || v === "food" || v === "freeze",
+  steps: (!en || v === "freeze" || v === "food") && fz.steps.length > 0,
+  thaw: en && v === "freeze",
+  leftOut: !en || v === "food" || v === "leftOut",
+  mold: en && v === "bad",
+  scenarios: en && v === "bad",
+  dates: en && (v === "food" || v === "bad"),
+  store: true,
+  quick: en && v === "food",
+};
+const dates = en ? datesFor(f) : null;
+const mold = en ? moldRuleFor(f) : null;
+const scenarios = en ? badScenariosFor(f) : [];
+const thaw = en ? thawVariantFor(f) : [];
+const quick = en && v === "food" ? modifierQA(f).filter(([q]) => !faq.some(([x]) => x.toLowerCase() === q.toLowerCase())).slice(0, 5) : [];
+
+// Links
+const nutrition = nutritionHref(f);
+const siblings = siblingsOf(page);
+const related = relatedOf(page);
+const alternates = alternatesOf(page);
+const enAlt = !en ? alternates.find((a) => a.lang === "en") : null;
+const otherLangs = alternates.filter((a) => a.href !== path && a.lang !== "en");
+
+const cat = categoryName(lang, f.category);
+const crumbs = [{ name: en ? "Home" : L!.s.ui.home, href: "/" }, { name: X.crumb, href: HUB }, { name: h1.replace(/[?:].*$/, "").replace(/^¿/, "") || FoodName }];
+const ld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    ORG,
+    {
+      "@type": "Article", "@id": `${abs(path)}#article`, headline: h1, description, url: abs(path), inLanguage: HTML_LANG[lang],
+      datePublished: SITE.verifiedISO, dateModified: REVIVED_UPDATED, author: { "@id": ORG["@id"] }, publisher: { "@id": ORG["@id"] },
+      about: { "@type": "Thing", name: FoodName }, isBasedOn: "https://www.foodsafety.gov/keep-food-safe/foodkeeper-app",
+    },
+    breadcrumbLd(crumbs, path),
+    faqLd(faq),
+  ],
+};
+const colon = lang === "fr" ? "\u202f: " : ": ";
+let n = 0;
+const num = () => `${++n}. `;
+---
+<Base title={title} description={description} path={path} jsonld={ld} ogType="article" lang={HTML_LANG[lang]} ogLocale={OG_LOCALE[lang]} alternates={alternates}
+  article={{ published: SITE.verifiedISO, modified: REVIVED_UPDATED, section: X.crumb }}>
+  <div class="wrap pt-6">
+    <Breadcrumb items={crumbs} />
+    <article class="rv max-w-[760px] mt-5">
+      <p class="kicker kicker-rule">{cat}</p>
+      <h1 class="h1x mt-2">{h1}</h1>
+      <p class="text-sm text-muted mt-2">{sub(X.updated, { date: updated })} · USDA FoodKeeper</p>
+      <p class="food-answer">{quote}</p>
+      <p class="rv-chips">
+        <span class={`chip ${chip(fz.tone)}`}>{en ? "Freezer" : L!.s.ui.freezer}{colon}{fz.label}</span>
+        <span class={`chip ${chip(lo.tone)}`}>{en ? "Left out overnight" : L!.s.food.hLeftOut}{colon}{lo.label}</span>
+      </p>
+
+      {show.table && (
+        <section aria-labelledby="rv-methods">
+          <h2 id="rv-methods" class="h2x">{num()}{H.methods}</h2>
+          <div class="tscroll mt-4">
+            <table class="dtable">
+              <thead><tr>{H.th.map((t) => <th scope="col">{t}</th>)}</tr></thead>
+              <tbody>{rows.map((r) => <tr><td>{r.method}</td><td><b>{r.duration}</b></td><td>{r.temp}</td><td class="text-muted">{r.note || "—"}</td></tr>)}</tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {show.leftOut && v === "leftOut" && (
+        <section aria-labelledby="rv-leftout">
+          <h2 id="rv-leftout" class="h2x">{num()}{H.leftOut}</h2>
+          <p><span class={`chip ${chip(lo.tone)}`}>{lo.label}</span></p>
+          <p>{lo.text}</p>
+          <p>Bacteria grow fastest between 40°F and 140°F (4–60°C), the "danger zone". The USDA rule is 2 hours at room temperature, or 1 hour above 90°F (32°C). A night on the counter is far past both, and reheating does not destroy every toxin that bacteria leave behind.</p>
+        </section>
+      )}
+
+      {show.signs && (
+        <section aria-labelledby="rv-signs">
+          <h2 id="rv-signs" class="h2x">{num()}{H.signs}</h2>
+          <ul class="bullets">{signs.map(([a, b]) => <li><b>{a}{colon.trimEnd()}</b> {b}</li>)}</ul>
+        </section>
+      )}
+
+      {show.mold && mold && (
+        <section aria-labelledby="rv-mold">
+          <h2 id="rv-mold" class="h2x">{num()}{mold.q}</h2>
+          <p><span class={`chip ${mold.verdict === "discard" ? "chip-no" : "chip-caution"}`}>{mold.label}</span></p>
+          <p>{mold.text}</p>
+        </section>
+      )}
+
+      {show.scenarios && scenarios.length > 0 && (
+        <section aria-labelledby="rv-ok">
+          <h2 id="rv-ok" class="h2x">{num()}Is it still OK if…</h2>
+          <div class="qa-list">{scenarios.map(([q, a]) => <div><h3 class="font-[600]">{q}</h3><p>{a}</p></div>)}</div>
+        </section>
+      )}
+
+      {show.freeze && (
+        <section aria-labelledby="rv-freeze">
+          <h2 id="rv-freeze" class="h2x">{num()}{H.freeze}</h2>
+          <p><span class={`chip ${chip(fz.tone)}`}>{fz.label}</span></p>
+          <p>{fz.detail}</p>
+          {show.steps && <ol class="bullets">{fz.steps.map((s) => <li>{s}</li>)}</ol>}
+        </section>
+      )}
+
+      {show.thaw && (
+        <section aria-labelledby="rv-thaw">
+          <h2 id="rv-thaw" class="h2x">{num()}How to thaw {foodName}</h2>
+          <ul class="bullets">{thaw.map(([a, b]) => <li><b>{a}:</b> {b}</li>)}</ul>
+        </section>
+      )}
+
+      {show.leftOut && v !== "leftOut" && (
+        <section aria-labelledby="rv-leftout">
+          <h2 id="rv-leftout" class="h2x">{num()}{H.leftOut}</h2>
+          <p><span class={`chip ${chip(lo.tone)}`}>{lo.label}</span></p>
+          <p>{lo.text}</p>
+        </section>
+      )}
+
+      {show.dates && dates && (
+        <section aria-labelledby="rv-dates">
+          <h2 id="rv-dates" class="h2x">{num()}Best-by, sell-by and opened dates</h2>
+          <p><b>{dates.unopened.title}.</b> {dates.unopened.text}</p>
+          <p><b>{dates.opened.title}.</b> {dates.opened.text}</p>
+        </section>
+      )}
+
+      {show.store && store.length > 0 && (
+        <section aria-labelledby="rv-store">
+          <h2 id="rv-store" class="h2x">{num()}{H.store}</h2>
+          <ul class="bullets">{store.map((s) => <li>{s}</li>)}</ul>
+        </section>
+      )}
+
+      {quick.length > 0 && (
+        <section aria-labelledby="rv-quick">
+          <h2 id="rv-quick" class="h2x">{num()}Quick answers</h2>
+          <div class="qa-list">{quick.map(([q, a]) => <div><h3 class="font-[600]">{q}</h3><p>{a}</p></div>)}</div>
+        </section>
+      )}
+
+      <section aria-labelledby="rv-faq">
+        <h2 id="rv-faq" class="h2x">{num()}{H.faq}</h2>
+        <div class="qa-list">{faq.map(([q, a]) => <div><h3 class="font-[600]">{q}</h3><p>{a}</p></div>)}</div>
+      </section>
+
+      <section aria-labelledby="rv-more">
+        <h2 id="rv-more" class="h2x">{num()}{sub(X.also, { n: FoodName })}</h2>
+        <ul class="bullets">
+          {siblings.map((s) => <li><a href={s.path}>{labelOf(s)}</a></li>)}
+          {enAlt && <li><a href={enAlt.href} hreflang="en">{L!.s.ui.readInEnglish}</a></li>}
+          {otherLangs.map((a) => <li><a href={a.href} hreflang={a.lang}>{labelOf(revivedAt(a.href)!)}</a></li>)}
+          {nutrition && <li><a href={nutrition}>{sub(X.nutrition, { n: en ? titleCase(f.name) : FoodName })}</a></li>}
+          <li><a href={HUB}>{X.hub}</a></li>
+        </ul>
+        {related.length > 0 && <>
+          <h3 class="font-[600] mt-6">{en ? "Related" : L!.s.ui.similar}</h3>
+          <ul class="bullets">{related.map((r) => <li><a href={r.path}>{labelOf(r)}</a></li>)}</ul>
+        </>}
+      </section>
+
+      <p class="text-sm text-muted mt-10">{sub(X.source, { date: checked })} {en ? "General food-safety information, not medical advice. If food smells, looks or feels wrong, throw it out." : L!.s.ui.disclaimer}</p>
+    </article>
+  </div>
+</Base>
+<style is:global>
+  .rv section { margin-top: 44px; }
+  .rv section > p, .rv .qa-list p { margin-top: 12px; line-height: 1.65; }
+  .rv a { color: var(--color-primary); }
+  .rv a:hover { text-decoration: underline; }
+  .rv-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .rv .chip { white-space: normal; }
+</style>

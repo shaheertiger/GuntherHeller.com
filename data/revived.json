@@ -1,0 +1,7745 @@
+{
+ "updated": "2026-12-21",
+ "pages": [
+  {
+   "path": "/baked-potatoes-left-out-overnight/",
+   "lang": "en",
+   "food": "baked-potatoes",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "baked potato left out overnight",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "can you eat 3 day old unopened baked potatoes",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/beef-broth-left-out-overnight/",
+   "lang": "en",
+   "food": "beef-broth",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "does beef broth go bad after refrigerated",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/beef-stew-left-out-overnight/",
+   "lang": "en",
+   "food": "beef-stew",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "food left out overnight 8c safe beef stew discard",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/bologna-left-out-overnight/",
+   "lang": "en",
+   "food": "bologna",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "how long can uou leave in freezer bologna",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-amaranth/",
+   "lang": "en",
+   "food": "amaranth",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long can you store amaranth before it goes bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-anchovies/",
+   "lang": "en",
+   "food": "anchovies",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how to freeze anchovies",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-bagels/",
+   "lang": "en",
+   "food": "bagels",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "is a 2 day old bagel bad",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    },
+    {
+     "q": "is bagel still good after 3 days",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-baked-potatoes/",
+   "lang": "en",
+   "food": "baked-potatoes",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "baked potato left out overnight",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "can you eat 3 day old unopened baked potatoes",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-barley/",
+   "lang": "en",
+   "food": "barley",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how to tell if pearl barley is bad",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-beef-broth/",
+   "lang": "en",
+   "food": "beef-broth",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "does beef broth go bad after refrigerated",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-beef-stew/",
+   "lang": "en",
+   "food": "beef-stew",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "food left out overnight 8c safe beef stew discard",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-beef-tongue/",
+   "lang": "en",
+   "food": "beef-tongue",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long does a cow tongue keep in the fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-bologna/",
+   "lang": "en",
+   "food": "bologna",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long can uou leave in freezer bologna",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-bone-broth/",
+   "lang": "en",
+   "food": "bone-broth",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can beef bone broth be left out overnight safely",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-bread/",
+   "lang": "en",
+   "food": "bread",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "bread goes bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-breakfast-sausage/",
+   "lang": "en",
+   "food": "breakfast-sausage",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "when do breakfast sausage go bad after being out of the freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-brisket/",
+   "lang": "en",
+   "food": "brisket",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "does brisket go bad before expiration date",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 3.5
+    },
+    {
+     "q": "usda brisket vacuum sealed freezer how long months",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-butterscotch-pie/",
+   "lang": "en",
+   "food": "butterscotch-pie",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "does the butterscotch pie automatically discard after 1 use",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-carrots/",
+   "lang": "en",
+   "food": "carrots",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how og do parsnips last in the frde",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-cassava-yuca/",
+   "lang": "en",
+   "food": "cassava-yuca",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "fresh casava how to find out if it has gone bad or not - blue line at the end?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-cauliflower/",
+   "lang": "en",
+   "food": "cauliflower",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "does cauliflour go bad in the freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-cheddar-cheese/",
+   "lang": "en",
+   "food": "cheddar-cheese",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "at what temperature does cheddar start to spoil",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-chicken-drumsticks/",
+   "lang": "en",
+   "food": "chicken-drumsticks",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "chicken drumsticks 2 days out of date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-chicken-thighs/",
+   "lang": "en",
+   "food": "chicken-thighs",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "do chicken thighs expire in 2 days",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-chitterlings/",
+   "lang": "en",
+   "food": "chitterlings",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long can chitterlings stay frozen",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8
+    },
+    {
+     "q": "how long can raw chitterlings keep in the refrigerator",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-chuck-roast/",
+   "lang": "en",
+   "food": "chuck-roast",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "does a chuck roast freeze well",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-clams/",
+   "lang": "en",
+   "food": "clams",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long will clam last in fridge once opened",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-clementines/",
+   "lang": "en",
+   "food": "clementines",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "are clementines in bad shape december 2026",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-cod/",
+   "lang": "en",
+   "food": "cod",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "left out salted cod in water overnight unrefrigerated",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1
+    },
+    {
+     "q": "can you freeze the cod from fish counter",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-collard-greens/",
+   "lang": "en",
+   "food": "collard-greens",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how can you tell if collards have gone bad?",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-cooked-shrimp/",
+   "lang": "en",
+   "food": "cooked-shrimp",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can 2 lb bag if frizen cooked shrimp left out overnight be safely esten????",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-country-ham/",
+   "lang": "en",
+   "food": "country-ham",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long can i let my country ham sit out to reach room temp",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-crab-legs/",
+   "lang": "en",
+   "food": "crab-legs",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "do frozen crab legs smell fishy",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-crackers/",
+   "lang": "en",
+   "food": "crackers",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long are crackers fit in the freezer",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-crayfish/",
+   "lang": "en",
+   "food": "crayfish",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can i freeze cooked crayfish 10 days befor christmas",
+     "imp": 5,
+     "clicks": 0,
+     "pos": 5
+    },
+    {
+     "q": "how cold.to.freeze crayfish",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-dried-mung-beans/",
+   "lang": "en",
+   "food": "dried-mung-beans",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "are dried mung beans safe after best before date unopened",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-duck/",
+   "lang": "en",
+   "food": "duck",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long can duck be frozen",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-dungeness-crab/",
+   "lang": "en",
+   "food": "dungeness-crab",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long will dungeness crab last in the fridge before cooking",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-eclairs/",
+   "lang": "en",
+   "food": "eclairs",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long do eclairs ladt past expiration date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    },
+    {
+     "q": "how long do eclairs ladt past expitation date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-english-muffins/",
+   "lang": "en",
+   "food": "english-muffins",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long do boughten english muffins last in crisper drawer in refrigerator",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-filet-mignon/",
+   "lang": "en",
+   "food": "filet-mignon",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "ok to freez fiket mignon 2 weeks before using?",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-flank-steak/",
+   "lang": "en",
+   "food": "flank-steak",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long is flank steak good in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-flatbread/",
+   "lang": "en",
+   "food": "flatbread",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "flatbread shelf life",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-flounder/",
+   "lang": "en",
+   "food": "flounder",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long can flounder",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-french-fries/",
+   "lang": "en",
+   "food": "french-fries",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "when do fries go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-fresh-cherries/",
+   "lang": "en",
+   "food": "fresh-cherries",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how many days fresh cherries in the reprigeeator",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 3.25
+    },
+    {
+     "q": "fresh cherries past best before date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    },
+    {
+     "q": "how long for cherries to go bad in fridge and smell bad",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-fresh-crab-meat/",
+   "lang": "en",
+   "food": "fresh-crab-meat",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can fresh crab meat be frozen in the container",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-fresh-herbs/",
+   "lang": "en",
+   "food": "fresh-herbs",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long do fresh herebs last in freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-frittata/",
+   "lang": "en",
+   "food": "frittata",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long does a vooked frittata keep in fridge",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-frozen-juice-concentrate/",
+   "lang": "en",
+   "food": "frozen-juice-concentrate",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long does frozen jucie concedntrate last after the best before date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    },
+    {
+     "q": "how long does frozen juice concentrate last after the best before date",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 1.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-goose/",
+   "lang": "en",
+   "food": "goose",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long is it safe to store a goose joint in the freezer",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-gooseberries/",
+   "lang": "en",
+   "food": "gooseberries",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "after how long do gooseberries go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    },
+    {
+     "q": "howlongcangooseberrysbefrozen",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-goulash/",
+   "lang": "en",
+   "food": "goulash",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "is it fine for me to eat goulash thats been forzen since september",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-ground-veal/",
+   "lang": "en",
+   "food": "ground-veal",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long does lean ground veal keep in the freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-half-half/",
+   "lang": "en",
+   "food": "half-half",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "i left half and half overnight in the car in mid dec can i use it",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-hamburger-buns/",
+   "lang": "en",
+   "food": "hamburger-buns",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "i have burger buns in the fridge that expired a month ago is that bad",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-ice-cream/",
+   "lang": "en",
+   "food": "ice-cream",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "gfrenh ice cfeam goes bad ftwr 2 moths?/",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-kiwi/",
+   "lang": "en",
+   "food": "kiwi",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "spoil kiwi fruit",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-lamb-shanks/",
+   "lang": "en",
+   "food": "lamb-shanks",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "waitrose lamb shanks can you freeze them",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-lemons/",
+   "lang": "en",
+   "food": "lemons",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "foodkeeper lemons whole refrigerator \"10-21 days\" freezer not recommended",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3.6667
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-lychee/",
+   "lang": "en",
+   "food": "lychee",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long does lychees last in the fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-margarine/",
+   "lang": "en",
+   "food": "margarine",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how to thaw frozen maragarine at home",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-meatballs/",
+   "lang": "en",
+   "food": "meatballs",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "do meatballs go bad in the fridge",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3
+    },
+    {
+     "q": "can meatballs survive fridge for 2 weeks?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "how long do swedish meatballs last in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-mincemeat-pie/",
+   "lang": "en",
+   "food": "mincemeat-pie",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how to tell if mince pie mincemeat has gone off",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-miso-soup/",
+   "lang": "en",
+   "food": "miso-soup",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long can miso soup stay in fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-nacho-cheese/",
+   "lang": "en",
+   "food": "nacho-cheese",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "gow long is the plantbased natcho cheese good gor in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-parsnips/",
+   "lang": "en",
+   "food": "parsnips",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long do fresh parsnips last",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6
+    },
+    {
+     "q": "how long wll a sealed bag of parsnips last in fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    },
+    {
+     "q": "how long do frozen parsnips say safe to eat if frozen for a long time",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "how long frozen parsnips last",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    },
+    {
+     "q": "how long parsnip keeps in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-pasteurized-crab-meat/",
+   "lang": "en",
+   "food": "pasteurized-crab-meat",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "is pasturized crab safe for 3 days",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-pears/",
+   "lang": "en",
+   "food": "pears",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "do pears ever go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "frozen pears can last how many month",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-pheasant/",
+   "lang": "en",
+   "food": "pheasant",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can you freeze a pheasant after two days in the fridge#",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-pickled-herring/",
+   "lang": "en",
+   "food": "pickled-herring",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "does pickled herring go bad if refrigerate d",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-pollock/",
+   "lang": "en",
+   "food": "pollock",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long does thawes pollock roe last for",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2.5
+    },
+    {
+     "q": "how to tell if pollock is off",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-pork-chops/",
+   "lang": "en",
+   "food": "pork-chops",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can you freeze stuffed pork in kitchen foil",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-pot-roast/",
+   "lang": "en",
+   "food": "pot-roast",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long will a pot roast last in the freezer",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-pozole/",
+   "lang": "en",
+   "food": "pozole",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "does pozole go bad in one day",
+     "imp": 2,
+     "clicks": 2,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-prosciutto/",
+   "lang": "en",
+   "food": "prosciutto",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can i freeze opened prosciutto and defrost later",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-russet-potatoes/",
+   "lang": "en",
+   "food": "russet-potatoes",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long do russet potaoes last in the pantry",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-sage/",
+   "lang": "en",
+   "food": "sage",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long do sage last in the fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-salami/",
+   "lang": "en",
+   "food": "salami",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "when does salami go bad",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-saltine-crackers/",
+   "lang": "en",
+   "food": "saltine-crackers",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can i freeze saltine crackers",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "can we freeze saltine crackers",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-sirloin-steak/",
+   "lang": "en",
+   "food": "sirloin-steak",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long to keep rolled sirloin in fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    },
+    {
+     "q": "how to store siloin of beef in freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-sorbet/",
+   "lang": "en",
+   "food": "sorbet",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "is frozen unopened sorbet safe after best before date",
+     "imp": 6,
+     "clicks": 0,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-sorghum/",
+   "lang": "en",
+   "food": "sorghum",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "cook and store shorgum in freezer",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-stew/",
+   "lang": "en",
+   "food": "stew",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "how long can i keep stew",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-stuffed-chicken-breasts/",
+   "lang": "en",
+   "food": "stuffed-chicken-breasts",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "is it okay to freeze stuffed cream cheese chicken breasts",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-stuffed-pork-chops/",
+   "lang": "en",
+   "food": "stuffed-pork-chops",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can i freeze stuffed pork filet",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-turducken/",
+   "lang": "en",
+   "food": "turducken",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can you freeze a ready to eat turducken",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-vacuum-packed-ham/",
+   "lang": "en",
+   "food": "vacuum-packed-ham",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "can vacuum packed gammon smell",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/can-you-freeze-yogurt/",
+   "lang": "en",
+   "food": "yogurt",
+   "variant": "freeze",
+   "keywords": [
+    {
+     "q": "yogurt left out overnight safe 2 hour rule",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/clams-left-out-overnight/",
+   "lang": "en",
+   "food": "clams",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "how long will clam last in fridge once opened",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/cod-left-out-overnight/",
+   "lang": "en",
+   "food": "cod",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "left out salted cod in water overnight unrefrigerated",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1
+    },
+    {
+     "q": "can you freeze the cod from fish counter",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/coleslaw-left-out-overnight/",
+   "lang": "en",
+   "food": "coleslaw",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "how long can slaw sit out",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/cooked-shrimp-left-out-overnight/",
+   "lang": "en",
+   "food": "cooked-shrimp",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "can 2 lb bag if frizen cooked shrimp left out overnight be safely esten????",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/country-ham-left-out-overnight/",
+   "lang": "en",
+   "food": "country-ham",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "how long can i let my country ham sit out to reach room temp",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/does-amaranth-go-bad/",
+   "lang": "en",
+   "food": "amaranth",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can you store amaranth before it goes bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/does-anchovies-go-bad/",
+   "lang": "en",
+   "food": "anchovies",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how to freeze anchovies",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/does-animal-crackers-go-bad/",
+   "lang": "en",
+   "food": "animal-crackers",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does animal crackers last beyond the expiration date",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 3.5
+    }
+   ]
+  },
+  {
+   "path": "/does-bagels-go-bad/",
+   "lang": "en",
+   "food": "bagels",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "is a 2 day old bagel bad",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    },
+    {
+     "q": "is bagel still good after 3 days",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/does-baked-potatoes-go-bad/",
+   "lang": "en",
+   "food": "baked-potatoes",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "baked potato left out overnight",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "can you eat 3 day old unopened baked potatoes",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/does-barley-go-bad/",
+   "lang": "en",
+   "food": "barley",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how to tell if pearl barley is bad",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-basmati-rice-go-bad/",
+   "lang": "en",
+   "food": "basmati-rice",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does basmati rice go bad?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/does-bay-leaves-go-bad/",
+   "lang": "en",
+   "food": "bay-leaves",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "unopened bay leaves .do they get old",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-beef-broth-go-bad/",
+   "lang": "en",
+   "food": "beef-broth",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does beef broth go bad after refrigerated",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/does-beef-stew-go-bad/",
+   "lang": "en",
+   "food": "beef-stew",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "food left out overnight 8c safe beef stew discard",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-beef-tongue-go-bad/",
+   "lang": "en",
+   "food": "beef-tongue",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does a cow tongue keep in the fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    }
+   ]
+  },
+  {
+   "path": "/does-bologna-go-bad/",
+   "lang": "en",
+   "food": "bologna",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can uou leave in freezer bologna",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-bone-broth-go-bad/",
+   "lang": "en",
+   "food": "bone-broth",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can beef bone broth be left out overnight safely",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/does-bread-go-bad/",
+   "lang": "en",
+   "food": "bread",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "bread goes bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-breakfast-sausage-go-bad/",
+   "lang": "en",
+   "food": "breakfast-sausage",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "when do breakfast sausage go bad after being out of the freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-brisket-go-bad/",
+   "lang": "en",
+   "food": "brisket",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does brisket go bad before expiration date",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 3.5
+    },
+    {
+     "q": "usda brisket vacuum sealed freezer how long months",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-butterscotch-pie-go-bad/",
+   "lang": "en",
+   "food": "butterscotch-pie",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does the butterscotch pie automatically discard after 1 use",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    }
+   ]
+  },
+  {
+   "path": "/does-cajun-seasoning-go-bad/",
+   "lang": "en",
+   "food": "cajun-seasoning",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does cajun choice seasoning go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/does-canned-chili-go-bad/",
+   "lang": "en",
+   "food": "canned-chili",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does unopened canned chili last",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-carrots-go-bad/",
+   "lang": "en",
+   "food": "carrots",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how og do parsnips last in the frde",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-cassava-yuca-go-bad/",
+   "lang": "en",
+   "food": "cassava-yuca",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "fresh casava how to find out if it has gone bad or not - blue line at the end?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-cauliflower-go-bad/",
+   "lang": "en",
+   "food": "cauliflower",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does cauliflour go bad in the freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-cayenne-pepper-go-bad/",
+   "lang": "en",
+   "food": "cayenne-pepper",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does cayenne powder last after opening",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-cheddar-cheese-go-bad/",
+   "lang": "en",
+   "food": "cheddar-cheese",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "at what temperature does cheddar start to spoil",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/does-chicken-drumsticks-go-bad/",
+   "lang": "en",
+   "food": "chicken-drumsticks",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "chicken drumsticks 2 days out of date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-chicken-thighs-go-bad/",
+   "lang": "en",
+   "food": "chicken-thighs",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "do chicken thighs expire in 2 days",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    }
+   ]
+  },
+  {
+   "path": "/does-chili-sauce-go-bad/",
+   "lang": "en",
+   "food": "chili-sauce",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long do unopened chili sauce last",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "can chilli sauce go off",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-chitterlings-go-bad/",
+   "lang": "en",
+   "food": "chitterlings",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can chitterlings stay frozen",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8
+    },
+    {
+     "q": "how long can raw chitterlings keep in the refrigerator",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/does-chives-go-bad/",
+   "lang": "en",
+   "food": "chives",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can chives stay in a salad for a week",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-chuck-roast-go-bad/",
+   "lang": "en",
+   "food": "chuck-roast",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does a chuck roast freeze well",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/does-clams-go-bad/",
+   "lang": "en",
+   "food": "clams",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long will clam last in fridge once opened",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/does-clementines-go-bad/",
+   "lang": "en",
+   "food": "clementines",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "are clementines in bad shape december 2026",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/does-cod-go-bad/",
+   "lang": "en",
+   "food": "cod",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "left out salted cod in water overnight unrefrigerated",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1
+    },
+    {
+     "q": "can you freeze the cod from fish counter",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/does-coleslaw-go-bad/",
+   "lang": "en",
+   "food": "coleslaw",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can slaw sit out",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/does-collard-greens-go-bad/",
+   "lang": "en",
+   "food": "collard-greens",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how can you tell if collards have gone bad?",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-cooked-shrimp-go-bad/",
+   "lang": "en",
+   "food": "cooked-shrimp",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can 2 lb bag if frizen cooked shrimp left out overnight be safely esten????",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-corn-tortillas-go-bad/",
+   "lang": "en",
+   "food": "corn-tortillas",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "do corn tortillas ever go bad",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 9.6667
+    }
+   ]
+  },
+  {
+   "path": "/does-cornmeal-go-bad/",
+   "lang": "en",
+   "food": "cornmeal",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does a bag of martha stewart cornmeal last after it's been opened and after expiration date",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-country-ham-go-bad/",
+   "lang": "en",
+   "food": "country-ham",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can i let my country ham sit out to reach room temp",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/does-crab-legs-go-bad/",
+   "lang": "en",
+   "food": "crab-legs",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "do frozen crab legs smell fishy",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-crackers-go-bad/",
+   "lang": "en",
+   "food": "crackers",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long are crackers fit in the freezer",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/does-crayfish-go-bad/",
+   "lang": "en",
+   "food": "crayfish",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can i freeze cooked crayfish 10 days befor christmas",
+     "imp": 5,
+     "clicks": 0,
+     "pos": 5
+    },
+    {
+     "q": "how cold.to.freeze crayfish",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-cumin-go-bad/",
+   "lang": "en",
+   "food": "cumin",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long dues a cumin cold last",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-dried-mung-beans-go-bad/",
+   "lang": "en",
+   "food": "dried-mung-beans",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "are dried mung beans safe after best before date unopened",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-dried-parsley-go-bad/",
+   "lang": "en",
+   "food": "dried-parsley",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does dried parsley last",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-duck-go-bad/",
+   "lang": "en",
+   "food": "duck",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can duck be frozen",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-dungeness-crab-go-bad/",
+   "lang": "en",
+   "food": "dungeness-crab",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long will dungeness crab last in the fridge before cooking",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-eclairs-go-bad/",
+   "lang": "en",
+   "food": "eclairs",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long do eclairs ladt past expiration date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    },
+    {
+     "q": "how long do eclairs ladt past expitation date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3.5
+    }
+   ]
+  },
+  {
+   "path": "/does-english-muffins-go-bad/",
+   "lang": "en",
+   "food": "english-muffins",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long do boughten english muffins last in crisper drawer in refrigerator",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/does-filet-mignon-go-bad/",
+   "lang": "en",
+   "food": "filet-mignon",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "ok to freez fiket mignon 2 weeks before using?",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/does-flank-steak-go-bad/",
+   "lang": "en",
+   "food": "flank-steak",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long is flank steak good in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-flatbread-go-bad/",
+   "lang": "en",
+   "food": "flatbread",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "flatbread shelf life",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/does-flounder-go-bad/",
+   "lang": "en",
+   "food": "flounder",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can flounder",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-french-fries-go-bad/",
+   "lang": "en",
+   "food": "french-fries",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "when do fries go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/does-fresh-cherries-go-bad/",
+   "lang": "en",
+   "food": "fresh-cherries",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how many days fresh cherries in the reprigeeator",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 3.25
+    },
+    {
+     "q": "fresh cherries past best before date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    },
+    {
+     "q": "how long for cherries to go bad in fridge and smell bad",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/does-fresh-crab-meat-go-bad/",
+   "lang": "en",
+   "food": "fresh-crab-meat",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can fresh crab meat be frozen in the container",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/does-fresh-herbs-go-bad/",
+   "lang": "en",
+   "food": "fresh-herbs",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long do fresh herebs last in freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-frittata-go-bad/",
+   "lang": "en",
+   "food": "frittata",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does a vooked frittata keep in fridge",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-frozen-juice-concentrate-go-bad/",
+   "lang": "en",
+   "food": "frozen-juice-concentrate",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does frozen jucie concedntrate last after the best before date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    },
+    {
+     "q": "how long does frozen juice concentrate last after the best before date",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 1.5
+    }
+   ]
+  },
+  {
+   "path": "/does-fruit-snacks-go-bad/",
+   "lang": "en",
+   "food": "fruit-snacks",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "best by date on fruit snacks",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-goose-go-bad/",
+   "lang": "en",
+   "food": "goose",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long is it safe to store a goose joint in the freezer",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/does-gooseberries-go-bad/",
+   "lang": "en",
+   "food": "gooseberries",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "after how long do gooseberries go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    },
+    {
+     "q": "howlongcangooseberrysbefrozen",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-goulash-go-bad/",
+   "lang": "en",
+   "food": "goulash",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "is it fine for me to eat goulash thats been forzen since september",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/does-ground-veal-go-bad/",
+   "lang": "en",
+   "food": "ground-veal",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does lean ground veal keep in the freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-half-half-go-bad/",
+   "lang": "en",
+   "food": "half-half",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "i left half and half overnight in the car in mid dec can i use it",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/does-hamburger-buns-go-bad/",
+   "lang": "en",
+   "food": "hamburger-buns",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "i have burger buns in the fridge that expired a month ago is that bad",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-horseradish-go-bad/",
+   "lang": "en",
+   "food": "horseradish",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can horseradish go mouldy",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/does-ice-cream-go-bad/",
+   "lang": "en",
+   "food": "ice-cream",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "gfrenh ice cfeam goes bad ftwr 2 moths?/",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-jicama-go-bad/",
+   "lang": "en",
+   "food": "jicama",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can a jicama set on counter",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/does-kiwi-go-bad/",
+   "lang": "en",
+   "food": "kiwi",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "spoil kiwi fruit",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/does-lamb-shanks-go-bad/",
+   "lang": "en",
+   "food": "lamb-shanks",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "waitrose lamb shanks can you freeze them",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-lemons-go-bad/",
+   "lang": "en",
+   "food": "lemons",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "foodkeeper lemons whole refrigerator \"10-21 days\" freezer not recommended",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3.6667
+    }
+   ]
+  },
+  {
+   "path": "/does-lychee-go-bad/",
+   "lang": "en",
+   "food": "lychee",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does lychees last in the fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7.5
+    }
+   ]
+  },
+  {
+   "path": "/does-margarine-go-bad/",
+   "lang": "en",
+   "food": "margarine",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how to thaw frozen maragarine at home",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-meatballs-go-bad/",
+   "lang": "en",
+   "food": "meatballs",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "do meatballs go bad in the fridge",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3
+    },
+    {
+     "q": "can meatballs survive fridge for 2 weeks?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "how long do swedish meatballs last in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/does-mincemeat-pie-go-bad/",
+   "lang": "en",
+   "food": "mincemeat-pie",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how to tell if mince pie mincemeat has gone off",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/does-miso-soup-go-bad/",
+   "lang": "en",
+   "food": "miso-soup",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can miso soup stay in fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-mung-bean-sprouts-go-bad/",
+   "lang": "en",
+   "food": "mung-bean-sprouts",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "cooked mung bean sprouts how long in the refrigerator",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-nacho-cheese-go-bad/",
+   "lang": "en",
+   "food": "nacho-cheese",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "gow long is the plantbased natcho cheese good gor in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/does-oatmeal-go-bad/",
+   "lang": "en",
+   "food": "oatmeal",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "is oatmeal still good after 6 months?",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3.6667
+    }
+   ]
+  },
+  {
+   "path": "/does-parsnips-go-bad/",
+   "lang": "en",
+   "food": "parsnips",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long do fresh parsnips last",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6
+    },
+    {
+     "q": "how long wll a sealed bag of parsnips last in fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    },
+    {
+     "q": "how long do frozen parsnips say safe to eat if frozen for a long time",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "how long frozen parsnips last",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    },
+    {
+     "q": "how long parsnip keeps in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/does-pasteurized-crab-meat-go-bad/",
+   "lang": "en",
+   "food": "pasteurized-crab-meat",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "is pasturized crab safe for 3 days",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/does-pears-go-bad/",
+   "lang": "en",
+   "food": "pears",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "do pears ever go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "frozen pears can last how many month",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-pheasant-go-bad/",
+   "lang": "en",
+   "food": "pheasant",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can you freeze a pheasant after two days in the fridge#",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/does-pickled-beets-go-bad/",
+   "lang": "en",
+   "food": "pickled-beets",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does pickled beetroot go off",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-pickled-herring-go-bad/",
+   "lang": "en",
+   "food": "pickled-herring",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does pickled herring go bad if refrigerate d",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/does-pollock-go-bad/",
+   "lang": "en",
+   "food": "pollock",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long does thawes pollock roe last for",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2.5
+    },
+    {
+     "q": "how to tell if pollock is off",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/does-pork-chops-go-bad/",
+   "lang": "en",
+   "food": "pork-chops",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can you freeze stuffed pork in kitchen foil",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-pot-roast-go-bad/",
+   "lang": "en",
+   "food": "pot-roast",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long will a pot roast last in the freezer",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-pozole-go-bad/",
+   "lang": "en",
+   "food": "pozole",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does pozole go bad in one day",
+     "imp": 2,
+     "clicks": 2,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-prosciutto-go-bad/",
+   "lang": "en",
+   "food": "prosciutto",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can i freeze opened prosciutto and defrost later",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-roasted-nuts-go-bad/",
+   "lang": "en",
+   "food": "roasted-nuts",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "usda foodkeeper roasted nuts opened refrigerator freezer peanuts",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8.5
+    }
+   ]
+  },
+  {
+   "path": "/does-russet-potatoes-go-bad/",
+   "lang": "en",
+   "food": "russet-potatoes",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long do russet potaoes last in the pantry",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    }
+   ]
+  },
+  {
+   "path": "/does-sage-go-bad/",
+   "lang": "en",
+   "food": "sage",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long do sage last in the fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8.5
+    }
+   ]
+  },
+  {
+   "path": "/does-salami-go-bad/",
+   "lang": "en",
+   "food": "salami",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "when does salami go bad",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-saltine-crackers-go-bad/",
+   "lang": "en",
+   "food": "saltine-crackers",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can i freeze saltine crackers",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "can we freeze saltine crackers",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-sesame-oil-go-bad/",
+   "lang": "en",
+   "food": "sesame-oil",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does sessame oul go off",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    },
+    {
+     "q": "how long does sesame oil last in freezer",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/does-shepherds-pie-go-bad/",
+   "lang": "en",
+   "food": "shepherds-pie",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "shepherd's pie refrigerator shelf life",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 9.5
+    },
+    {
+     "q": "shepherd's pie shelf life",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/does-shortening-go-bad/",
+   "lang": "en",
+   "food": "shortening",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how to tell if shortening is bad",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    },
+    {
+     "q": "how to tell if tenderflake shortening is still good",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-sirloin-steak-go-bad/",
+   "lang": "en",
+   "food": "sirloin-steak",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long to keep rolled sirloin in fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    },
+    {
+     "q": "how to store siloin of beef in freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/does-sorbet-go-bad/",
+   "lang": "en",
+   "food": "sorbet",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "is frozen unopened sorbet safe after best before date",
+     "imp": 6,
+     "clicks": 0,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/does-sorghum-go-bad/",
+   "lang": "en",
+   "food": "sorghum",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "cook and store shorgum in freezer",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/does-split-peas-go-bad/",
+   "lang": "en",
+   "food": "split-peas",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "do split peas go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/does-stew-go-bad/",
+   "lang": "en",
+   "food": "stew",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can i keep stew",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/does-stuffed-chicken-breasts-go-bad/",
+   "lang": "en",
+   "food": "stuffed-chicken-breasts",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "is it okay to freeze stuffed cream cheese chicken breasts",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-stuffed-pork-chops-go-bad/",
+   "lang": "en",
+   "food": "stuffed-pork-chops",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can i freeze stuffed pork filet",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/does-stuffing-mix-go-bad/",
+   "lang": "en",
+   "food": "stuffing-mix",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how long can you keep stuffing mix?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/does-tahini-go-bad/",
+   "lang": "en",
+   "food": "tahini",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "does tahini go off?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/does-tamarind-paste-go-bad/",
+   "lang": "en",
+   "food": "tamarind-paste",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can tamarind paste go off on",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-taro-go-bad/",
+   "lang": "en",
+   "food": "taro",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "how to know if taro is bad?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/does-turducken-go-bad/",
+   "lang": "en",
+   "food": "turducken",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can you freeze a ready to eat turducken",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/does-vacuum-packed-ham-go-bad/",
+   "lang": "en",
+   "food": "vacuum-packed-ham",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "can vacuum packed gammon smell",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/does-yogurt-go-bad/",
+   "lang": "en",
+   "food": "yogurt",
+   "variant": "bad",
+   "keywords": [
+    {
+     "q": "yogurt left out overnight safe 2 hour rule",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/duck-left-out-overnight/",
+   "lang": "en",
+   "food": "duck",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "how long can duck be frozen",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/fresh-crab-meat-left-out-overnight/",
+   "lang": "en",
+   "food": "fresh-crab-meat",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "can fresh crab meat be frozen in the container",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/frittata-left-out-overnight/",
+   "lang": "en",
+   "food": "frittata",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "how long does a vooked frittata keep in fridge",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/half-half-left-out-overnight/",
+   "lang": "en",
+   "food": "half-half",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "i left half and half overnight in the car in mid dec can i use it",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-amaranth-last/",
+   "lang": "en",
+   "food": "amaranth",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can you store amaranth before it goes bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-anchovies-last/",
+   "lang": "en",
+   "food": "anchovies",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how to freeze anchovies",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-animal-crackers-last/",
+   "lang": "en",
+   "food": "animal-crackers",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does animal crackers last beyond the expiration date",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 3.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-bagels-last/",
+   "lang": "en",
+   "food": "bagels",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "is a 2 day old bagel bad",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    },
+    {
+     "q": "is bagel still good after 3 days",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-baked-potatoes-last/",
+   "lang": "en",
+   "food": "baked-potatoes",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "baked potato left out overnight",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "can you eat 3 day old unopened baked potatoes",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-barley-last/",
+   "lang": "en",
+   "food": "barley",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how to tell if pearl barley is bad",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-basmati-rice-last/",
+   "lang": "en",
+   "food": "basmati-rice",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does basmati rice go bad?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-bay-leaves-last/",
+   "lang": "en",
+   "food": "bay-leaves",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "unopened bay leaves .do they get old",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-beef-broth-last/",
+   "lang": "en",
+   "food": "beef-broth",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does beef broth go bad after refrigerated",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-beef-stew-last/",
+   "lang": "en",
+   "food": "beef-stew",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "food left out overnight 8c safe beef stew discard",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-beef-tongue-last/",
+   "lang": "en",
+   "food": "beef-tongue",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does a cow tongue keep in the fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-bologna-last/",
+   "lang": "en",
+   "food": "bologna",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can uou leave in freezer bologna",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-bone-broth-last/",
+   "lang": "en",
+   "food": "bone-broth",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can beef bone broth be left out overnight safely",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-bread-last/",
+   "lang": "en",
+   "food": "bread",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "bread goes bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-breakfast-sausage-last/",
+   "lang": "en",
+   "food": "breakfast-sausage",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "when do breakfast sausage go bad after being out of the freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-brisket-last/",
+   "lang": "en",
+   "food": "brisket",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does brisket go bad before expiration date",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 3.5
+    },
+    {
+     "q": "usda brisket vacuum sealed freezer how long months",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-butterscotch-pie-last/",
+   "lang": "en",
+   "food": "butterscotch-pie",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does the butterscotch pie automatically discard after 1 use",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-cajun-seasoning-last/",
+   "lang": "en",
+   "food": "cajun-seasoning",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does cajun choice seasoning go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-canned-chili-last/",
+   "lang": "en",
+   "food": "canned-chili",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does unopened canned chili last",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-carrots-last/",
+   "lang": "en",
+   "food": "carrots",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how og do parsnips last in the frde",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-cassava-yuca-last/",
+   "lang": "en",
+   "food": "cassava-yuca",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "fresh casava how to find out if it has gone bad or not - blue line at the end?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-cauliflower-last/",
+   "lang": "en",
+   "food": "cauliflower",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does cauliflour go bad in the freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-cayenne-pepper-last/",
+   "lang": "en",
+   "food": "cayenne-pepper",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does cayenne powder last after opening",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-cheddar-cheese-last/",
+   "lang": "en",
+   "food": "cheddar-cheese",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "at what temperature does cheddar start to spoil",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-chicken-drumsticks-last/",
+   "lang": "en",
+   "food": "chicken-drumsticks",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "chicken drumsticks 2 days out of date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-chicken-thighs-last/",
+   "lang": "en",
+   "food": "chicken-thighs",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "do chicken thighs expire in 2 days",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-chili-sauce-last/",
+   "lang": "en",
+   "food": "chili-sauce",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long do unopened chili sauce last",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "can chilli sauce go off",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-chitterlings-last/",
+   "lang": "en",
+   "food": "chitterlings",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can chitterlings stay frozen",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8
+    },
+    {
+     "q": "how long can raw chitterlings keep in the refrigerator",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-chives-last/",
+   "lang": "en",
+   "food": "chives",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can chives stay in a salad for a week",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-chuck-roast-last/",
+   "lang": "en",
+   "food": "chuck-roast",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does a chuck roast freeze well",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-clams-last/",
+   "lang": "en",
+   "food": "clams",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long will clam last in fridge once opened",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-clementines-last/",
+   "lang": "en",
+   "food": "clementines",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "are clementines in bad shape december 2026",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-cod-last/",
+   "lang": "en",
+   "food": "cod",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "left out salted cod in water overnight unrefrigerated",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1
+    },
+    {
+     "q": "can you freeze the cod from fish counter",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-coleslaw-last/",
+   "lang": "en",
+   "food": "coleslaw",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can slaw sit out",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-collard-greens-last/",
+   "lang": "en",
+   "food": "collard-greens",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how can you tell if collards have gone bad?",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-cooked-shrimp-last/",
+   "lang": "en",
+   "food": "cooked-shrimp",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can 2 lb bag if frizen cooked shrimp left out overnight be safely esten????",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-corn-tortillas-last/",
+   "lang": "en",
+   "food": "corn-tortillas",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "do corn tortillas ever go bad",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 9.6667
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-cornmeal-last/",
+   "lang": "en",
+   "food": "cornmeal",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does a bag of martha stewart cornmeal last after it's been opened and after expiration date",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-country-ham-last/",
+   "lang": "en",
+   "food": "country-ham",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can i let my country ham sit out to reach room temp",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-crab-legs-last/",
+   "lang": "en",
+   "food": "crab-legs",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "do frozen crab legs smell fishy",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-crackers-last/",
+   "lang": "en",
+   "food": "crackers",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long are crackers fit in the freezer",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-crayfish-last/",
+   "lang": "en",
+   "food": "crayfish",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can i freeze cooked crayfish 10 days befor christmas",
+     "imp": 5,
+     "clicks": 0,
+     "pos": 5
+    },
+    {
+     "q": "how cold.to.freeze crayfish",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-cumin-last/",
+   "lang": "en",
+   "food": "cumin",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long dues a cumin cold last",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-dried-mung-beans-last/",
+   "lang": "en",
+   "food": "dried-mung-beans",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "are dried mung beans safe after best before date unopened",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-dried-parsley-last/",
+   "lang": "en",
+   "food": "dried-parsley",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does dried parsley last",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-duck-last/",
+   "lang": "en",
+   "food": "duck",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can duck be frozen",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-dungeness-crab-last/",
+   "lang": "en",
+   "food": "dungeness-crab",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long will dungeness crab last in the fridge before cooking",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-eclairs-last/",
+   "lang": "en",
+   "food": "eclairs",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long do eclairs ladt past expiration date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    },
+    {
+     "q": "how long do eclairs ladt past expitation date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-english-muffins-last/",
+   "lang": "en",
+   "food": "english-muffins",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long do boughten english muffins last in crisper drawer in refrigerator",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-filet-mignon-last/",
+   "lang": "en",
+   "food": "filet-mignon",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "ok to freez fiket mignon 2 weeks before using?",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-flank-steak-last/",
+   "lang": "en",
+   "food": "flank-steak",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long is flank steak good in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-flatbread-last/",
+   "lang": "en",
+   "food": "flatbread",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "flatbread shelf life",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-flounder-last/",
+   "lang": "en",
+   "food": "flounder",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can flounder",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-french-fries-last/",
+   "lang": "en",
+   "food": "french-fries",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "when do fries go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-fresh-cherries-last/",
+   "lang": "en",
+   "food": "fresh-cherries",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how many days fresh cherries in the reprigeeator",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 3.25
+    },
+    {
+     "q": "fresh cherries past best before date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    },
+    {
+     "q": "how long for cherries to go bad in fridge and smell bad",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-fresh-crab-meat-last/",
+   "lang": "en",
+   "food": "fresh-crab-meat",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can fresh crab meat be frozen in the container",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-fresh-herbs-last/",
+   "lang": "en",
+   "food": "fresh-herbs",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long do fresh herebs last in freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-frittata-last/",
+   "lang": "en",
+   "food": "frittata",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does a vooked frittata keep in fridge",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-frozen-juice-concentrate-last/",
+   "lang": "en",
+   "food": "frozen-juice-concentrate",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does frozen jucie concedntrate last after the best before date",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    },
+    {
+     "q": "how long does frozen juice concentrate last after the best before date",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 1.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-fruit-snacks-last/",
+   "lang": "en",
+   "food": "fruit-snacks",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "best by date on fruit snacks",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-goose-last/",
+   "lang": "en",
+   "food": "goose",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long is it safe to store a goose joint in the freezer",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-gooseberries-last/",
+   "lang": "en",
+   "food": "gooseberries",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "after how long do gooseberries go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    },
+    {
+     "q": "howlongcangooseberrysbefrozen",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-goulash-last/",
+   "lang": "en",
+   "food": "goulash",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "is it fine for me to eat goulash thats been forzen since september",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-ground-veal-last/",
+   "lang": "en",
+   "food": "ground-veal",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does lean ground veal keep in the freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-half-half-last/",
+   "lang": "en",
+   "food": "half-half",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "i left half and half overnight in the car in mid dec can i use it",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-hamburger-buns-last/",
+   "lang": "en",
+   "food": "hamburger-buns",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "i have burger buns in the fridge that expired a month ago is that bad",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-horseradish-last/",
+   "lang": "en",
+   "food": "horseradish",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can horseradish go mouldy",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-ice-cream-last/",
+   "lang": "en",
+   "food": "ice-cream",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "gfrenh ice cfeam goes bad ftwr 2 moths?/",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-jicama-last/",
+   "lang": "en",
+   "food": "jicama",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can a jicama set on counter",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-kiwi-last/",
+   "lang": "en",
+   "food": "kiwi",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "spoil kiwi fruit",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-lamb-shanks-last/",
+   "lang": "en",
+   "food": "lamb-shanks",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "waitrose lamb shanks can you freeze them",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-lemons-last/",
+   "lang": "en",
+   "food": "lemons",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "foodkeeper lemons whole refrigerator \"10-21 days\" freezer not recommended",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3.6667
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-lychee-last/",
+   "lang": "en",
+   "food": "lychee",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does lychees last in the fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-margarine-last/",
+   "lang": "en",
+   "food": "margarine",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how to thaw frozen maragarine at home",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-meatballs-last/",
+   "lang": "en",
+   "food": "meatballs",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "do meatballs go bad in the fridge",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3
+    },
+    {
+     "q": "can meatballs survive fridge for 2 weeks?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "how long do swedish meatballs last in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-mincemeat-pie-last/",
+   "lang": "en",
+   "food": "mincemeat-pie",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how to tell if mince pie mincemeat has gone off",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-miso-soup-last/",
+   "lang": "en",
+   "food": "miso-soup",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can miso soup stay in fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-mung-bean-sprouts-last/",
+   "lang": "en",
+   "food": "mung-bean-sprouts",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cooked mung bean sprouts how long in the refrigerator",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-nacho-cheese-last/",
+   "lang": "en",
+   "food": "nacho-cheese",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "gow long is the plantbased natcho cheese good gor in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-oatmeal-last/",
+   "lang": "en",
+   "food": "oatmeal",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "is oatmeal still good after 6 months?",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3.6667
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-parsnips-last/",
+   "lang": "en",
+   "food": "parsnips",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long do fresh parsnips last",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6
+    },
+    {
+     "q": "how long wll a sealed bag of parsnips last in fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    },
+    {
+     "q": "how long do frozen parsnips say safe to eat if frozen for a long time",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "how long frozen parsnips last",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    },
+    {
+     "q": "how long parsnip keeps in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-pasteurized-crab-meat-last/",
+   "lang": "en",
+   "food": "pasteurized-crab-meat",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "is pasturized crab safe for 3 days",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-pears-last/",
+   "lang": "en",
+   "food": "pears",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "do pears ever go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "frozen pears can last how many month",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-pheasant-last/",
+   "lang": "en",
+   "food": "pheasant",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can you freeze a pheasant after two days in the fridge#",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-pickled-beets-last/",
+   "lang": "en",
+   "food": "pickled-beets",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does pickled beetroot go off",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-pickled-herring-last/",
+   "lang": "en",
+   "food": "pickled-herring",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does pickled herring go bad if refrigerate d",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-pollock-last/",
+   "lang": "en",
+   "food": "pollock",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long does thawes pollock roe last for",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2.5
+    },
+    {
+     "q": "how to tell if pollock is off",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-pork-chops-last/",
+   "lang": "en",
+   "food": "pork-chops",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can you freeze stuffed pork in kitchen foil",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-pot-roast-last/",
+   "lang": "en",
+   "food": "pot-roast",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long will a pot roast last in the freezer",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-pozole-last/",
+   "lang": "en",
+   "food": "pozole",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does pozole go bad in one day",
+     "imp": 2,
+     "clicks": 2,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-prosciutto-last/",
+   "lang": "en",
+   "food": "prosciutto",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can i freeze opened prosciutto and defrost later",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-roasted-nuts-last/",
+   "lang": "en",
+   "food": "roasted-nuts",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "usda foodkeeper roasted nuts opened refrigerator freezer peanuts",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-russet-potatoes-last/",
+   "lang": "en",
+   "food": "russet-potatoes",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long do russet potaoes last in the pantry",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-sage-last/",
+   "lang": "en",
+   "food": "sage",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long do sage last in the fridge",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-salami-last/",
+   "lang": "en",
+   "food": "salami",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "when does salami go bad",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-saltine-crackers-last/",
+   "lang": "en",
+   "food": "saltine-crackers",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can i freeze saltine crackers",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "can we freeze saltine crackers",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-sesame-oil-last/",
+   "lang": "en",
+   "food": "sesame-oil",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does sessame oul go off",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    },
+    {
+     "q": "how long does sesame oil last in freezer",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-shepherds-pie-last/",
+   "lang": "en",
+   "food": "shepherds-pie",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "shepherd's pie refrigerator shelf life",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 9.5
+    },
+    {
+     "q": "shepherd's pie shelf life",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-shortening-last/",
+   "lang": "en",
+   "food": "shortening",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how to tell if shortening is bad",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    },
+    {
+     "q": "how to tell if tenderflake shortening is still good",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-sirloin-steak-last/",
+   "lang": "en",
+   "food": "sirloin-steak",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long to keep rolled sirloin in fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    },
+    {
+     "q": "how to store siloin of beef in freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-sorbet-last/",
+   "lang": "en",
+   "food": "sorbet",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "is frozen unopened sorbet safe after best before date",
+     "imp": 6,
+     "clicks": 0,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-sorghum-last/",
+   "lang": "en",
+   "food": "sorghum",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cook and store shorgum in freezer",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-split-peas-last/",
+   "lang": "en",
+   "food": "split-peas",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "do split peas go bad",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-stew-last/",
+   "lang": "en",
+   "food": "stew",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can i keep stew",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-stuffed-chicken-breasts-last/",
+   "lang": "en",
+   "food": "stuffed-chicken-breasts",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "is it okay to freeze stuffed cream cheese chicken breasts",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-stuffed-pork-chops-last/",
+   "lang": "en",
+   "food": "stuffed-pork-chops",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can i freeze stuffed pork filet",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-stuffing-mix-last/",
+   "lang": "en",
+   "food": "stuffing-mix",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how long can you keep stuffing mix?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-tahini-last/",
+   "lang": "en",
+   "food": "tahini",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "does tahini go off?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-tamarind-paste-last/",
+   "lang": "en",
+   "food": "tamarind-paste",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can tamarind paste go off on",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-taro-last/",
+   "lang": "en",
+   "food": "taro",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "how to know if taro is bad?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-turducken-last/",
+   "lang": "en",
+   "food": "turducken",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can you freeze a ready to eat turducken",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-vacuum-packed-ham-last/",
+   "lang": "en",
+   "food": "vacuum-packed-ham",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "can vacuum packed gammon smell",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/how-long-does-yogurt-last/",
+   "lang": "en",
+   "food": "yogurt",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "yogurt left out overnight safe 2 hour rule",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/meatballs-left-out-overnight/",
+   "lang": "en",
+   "food": "meatballs",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "do meatballs go bad in the fridge",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3
+    },
+    {
+     "q": "can meatballs survive fridge for 2 weeks?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "how long do swedish meatballs last in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/mung-bean-sprouts-left-out-overnight/",
+   "lang": "en",
+   "food": "mung-bean-sprouts",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "cooked mung bean sprouts how long in the refrigerator",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/nacho-cheese-left-out-overnight/",
+   "lang": "en",
+   "food": "nacho-cheese",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "gow long is the plantbased natcho cheese good gor in the fridge",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/pork-chops-left-out-overnight/",
+   "lang": "en",
+   "food": "pork-chops",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "can you freeze stuffed pork in kitchen foil",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/salami-left-out-overnight/",
+   "lang": "en",
+   "food": "salami",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "when does salami go bad",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/yogurt-left-out-overnight/",
+   "lang": "en",
+   "food": "yogurt",
+   "variant": "leftOut",
+   "keywords": [
+    {
+     "q": "yogurt left out overnight safe 2 hour rule",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-apfelkuchen/",
+   "lang": "de",
+   "food": "apple-pie",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "apfelkuchen ais gefrierschrank",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-bacon/",
+   "lang": "de",
+   "food": "bacon",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "bacon haltbarkeit",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-beef-jerky/",
+   "lang": "de",
+   "food": "beef-jerky",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange ist beef jerky haltbar",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-blaetterteig/",
+   "lang": "de",
+   "food": "puff-pastry",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange ist blätterteig haltbar",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-bratwurst/",
+   "lang": "de",
+   "food": "bratwurst",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "haltbarkeit frische bratwurst fleischer",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2
+    },
+    {
+     "q": "wie lange kann man frische bratwurst im kühlschrtank aufbewahren?",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-buchweizen/",
+   "lang": "de",
+   "food": "buckwheat",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "kann bio buchweizen haltbar sein wie lange",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-bulgur/",
+   "lang": "de",
+   "food": "bulgur",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "bulgut i'm kühlschrank",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    },
+    {
+     "q": "wie lange ist bulgur haltbar",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-chicken-wings/",
+   "lang": "de",
+   "food": "chicken-wings",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "chicken wings aufgetaut haltbar",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-chili-con-carne/",
+   "lang": "de",
+   "food": "chili",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "chili con carne haltbarkeit kühlschrank",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-eisbergsalat/",
+   "lang": "de",
+   "food": "iceberg-lettuce",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange hält eisbergsalat im kühlschrank",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 9.6667
+    },
+    {
+     "q": "eisbergsalat wie lange haltbar?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    },
+    {
+     "q": "wie lange hält eisbergsalat",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-emmentaler/",
+   "lang": "de",
+   "food": "swiss-cheese",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "emmentaler käse lagern wie lange",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-erdnuesse-schale/",
+   "lang": "de",
+   "food": "peanuts-shell",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "gerästete erdnüsse mit schale haltbarkeit",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-feta/",
+   "lang": "de",
+   "food": "feta",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange hält sich feta käse im kühlschrank iffen",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-fladenbrot/",
+   "lang": "de",
+   "food": "flatbread",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "ich möchte eine gute fladen brod backen die übernacht in kühlschrank bleibt.",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-fleischwurst/",
+   "lang": "de",
+   "food": "bologna",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange hält sich fleischwurst",
+     "imp": 5,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-frischer-mozzarella/",
+   "lang": "de",
+   "food": "fresh-mozzarella",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "mozarella haltbarkeit",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-frischkaese/",
+   "lang": "de",
+   "food": "cream-cheese",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange hält frischkäse vom fisch",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-gebratener-reis/",
+   "lang": "de",
+   "food": "fried-rice",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange haltet gebratener reis im kühlschrank",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-gekochte-bohnen/",
+   "lang": "de",
+   "food": "cooked-beans",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange halten bohnen im kühlschrank",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    },
+    {
+     "q": "gekochte bohnen haltbar",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-geraeucherte-bratwurst/",
+   "lang": "de",
+   "food": "smoked-bratwurst",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie kann ich frischgereucherte bratwurst für längre zeit aufheben",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-ghee/",
+   "lang": "de",
+   "food": "ghee",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "ghee haltbarkeit",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    },
+    {
+     "q": "muss man ghee im kühlschrank aufbewahren?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-griechischer-joghurt/",
+   "lang": "de",
+   "food": "greek-yogurt",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange ist 10%iger griechischer joghurt haltbar?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2.5
+    },
+    {
+     "q": "dauer haltbarkeit griechischer joghurt",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-grillhaehnchen/",
+   "lang": "de",
+   "food": "rotisserie-chicken",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange grillhähnchen im kühlschrank",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-gurken/",
+   "lang": "de",
+   "food": "cucumbers",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange sind gurken haltbar",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-haehnchenkeulen/",
+   "lang": "de",
+   "food": "chicken-legs",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange sind hähnchenkeulen haltbar",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-kaesekuchen/",
+   "lang": "de",
+   "food": "cheesecake",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange hält sich käse kuchen",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 9
+    },
+    {
+     "q": "wie lange ist selbstgebackener käsekuchen im kühlschrank haltbar",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-kefir/",
+   "lang": "de",
+   "food": "kefir",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange ist kefir nach dem öffnen haltbar",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 14
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-leinsamen-geschrotet/",
+   "lang": "de",
+   "food": "flaxseed-ground",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "geschroteter leinsamen in glas oder tupperdose in den kühlschrank?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-leinsamen/",
+   "lang": "de",
+   "food": "flaxseed-whole-seed",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange können leinsamen ungeschrotet haltbar sein",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-linsen/",
+   "lang": "de",
+   "food": "lentils",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange halten linsen original verpackt",
+     "imp": 1,
+     "clicks": 2,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-lorbeerblaetter/",
+   "lang": "de",
+   "food": "bay-leaves",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange loorbeerblätter haltbar",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    },
+    {
+     "q": "wie lange sind loorbeerblätter verwendbar",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-miesmuscheln/",
+   "lang": "de",
+   "food": "mussels",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange gekochte miesmuscheln im kühlschrank haltbar vakuumiert",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 1.75
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-muerbeteig-kuehlregal/",
+   "lang": "de",
+   "food": "refrigerated-pie-crust",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "haltbarkeit von mürbeteig im kühlschrank",
+     "imp": 6,
+     "clicks": 0,
+     "pos": 4.5
+    },
+    {
+     "q": "wie lange kann man mürbeteig aufbewahren",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 9.3333
+    },
+    {
+     "q": "mürbeteig im kühlschrank aufbewahren",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 9.5
+    },
+    {
+     "q": "mürbeteig im kühlschrank haltbar wie lange ei butter",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    },
+    {
+     "q": "mürbteig war zwei tage im kühlschrank",
+     "imp": 2,
+     "clicks": 2,
+     "pos": 5
+    },
+    {
+     "q": "wie lange hält mürbeteig im kühlschrank",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8
+    },
+    {
+     "q": "wie lange hält mürbeteig im kühlscjrank",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "wie lange hält mürbteig in kühlschrank",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    },
+    {
+     "q": "wie lange kann man frischen mürbeteig im kühlschrank lassen",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "wielang mürbteig im kühlschrank haltbar",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-muffins/",
+   "lang": "de",
+   "food": "muffins",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "kann ich muffins nach drei tagen noch essen",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-nudelsalat/",
+   "lang": "de",
+   "food": "pasta-salad",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wielange selbsgemachter nudelsalat haltbar",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-parmesan-gerieben/",
+   "lang": "de",
+   "food": "grated-parmesan",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "geriebener parmesan haltbarkeit bei raumtemperatur",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-parmesan/",
+   "lang": "de",
+   "food": "parmesan-cheese",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "parmesan - lagerung im kühlschrank?",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 10
+    },
+    {
+     "q": "wie lange ist parmesan im kühlschrank haltbar",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    },
+    {
+     "q": "wie lange geöffneten parmesan öffnen?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-rindergulasch/",
+   "lang": "de",
+   "food": "beef-stew-meat",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wielange kann rindergulasch bor dem kochen im kühlschrank lagern",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-rindfleischeintopf/",
+   "lang": "de",
+   "food": "beef-stew",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wieviel tage kann uch boeuf burburgnon im kuehlsvhran",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-rote-currypaste/",
+   "lang": "de",
+   "food": "thai-red-curry-paste",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange hält currypaste?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-sauerkraut/",
+   "lang": "de",
+   "food": "sauerkraut",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange hält sich frische sauerkraut im kühlschrank",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-sojasprossen/",
+   "lang": "de",
+   "food": "bean-sprouts",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange halten frische sojasprossen.im kühlschrank",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-speisestaerke/",
+   "lang": "de",
+   "food": "cornstarch",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange hält sich speisestärke",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-spinat/",
+   "lang": "de",
+   "food": "spinach",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange  ist spinat nach der haltbarkeit haltbar",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-staudensellerie/",
+   "lang": "de",
+   "food": "celery",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "kann man staudensellerie im kühlschrank lagern",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-suppe/",
+   "lang": "de",
+   "food": "soup",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "kartoffel suppe 2 tage im kühlschran, noch essbar",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-thunfischsteaks/",
+   "lang": "de",
+   "food": "tuna-steaks",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "lidl thunfischsteak haltbarkeit",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-tofu/",
+   "lang": "de",
+   "food": "tofu",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "räuchertofu wie lange haltbar nach ablauf",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-tomatensosse-eingekocht/",
+   "lang": "de",
+   "food": "home-canned-tomato-sauce",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "eingemachte tomatensauce im külschrank wie lange haltbar ?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-ziegenkaese/",
+   "lang": "de",
+   "food": "goat-cheese",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "ziegenfrischkäse wie lange noch haltbar",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    },
+    {
+     "q": "ziegenkáse wie lange haltbar",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-zitronen/",
+   "lang": "de",
+   "food": "lemons",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "zitronen haltbarkeit tabelle",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-zitronensaft-frisch/",
+   "lang": "de",
+   "food": "fresh-lemon-juice",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange ist eine frisch gepresste zitrone im kühlschrank haltbar",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/de/haltbarkeit-zitronensaft/",
+   "lang": "de",
+   "food": "lemon-juice",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "wie lange hält zitronensaftim ks",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-albondigas/",
+   "lang": "es",
+   "food": "meatballs",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuantos dias pueden durar unas albondigas ya hechas",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-almejas/",
+   "lang": "es",
+   "food": "clams",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto tiempo se conservan en la nevera las almejas",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-avena-grano/",
+   "lang": "es",
+   "food": "oats",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "avena bircher cuanto dura",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    },
+    {
+     "q": "cuanto dura avena bricher en la refri",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-azucar/",
+   "lang": "es",
+   "food": "sugar",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto acorta la vida el azucar",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-barras-granola/",
+   "lang": "es",
+   "food": "granola-bars",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "usualmente en cuento tiempo expiran los granola bars",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-betabeles/",
+   "lang": "es",
+   "food": "beets",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto tiempo diran los betabeles veudos",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-cacahuates/",
+   "lang": "es",
+   "food": "peanuts",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "como guardar cacahuates salados procesados sirve sin estar cerrado",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "como guardar cacahuates salados procesados",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "como guardar cacahuates sin que se haga feo",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-camarones/",
+   "lang": "es",
+   "food": "shrimp",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto duran los camarones en el refrigerador",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-carne-chivo-cortes/",
+   "lang": "es",
+   "food": "goat-meat-whole-cuts",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuántos años dura una carne de chivo marinada",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-cerezas-frescas/",
+   "lang": "es",
+   "food": "fresh-cherries",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto duran las cerezas frescas en el refrigerador",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3.5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-chicharrones-cerdo/",
+   "lang": "es",
+   "food": "pork-rinds",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto duran los chicharrones",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-chorizo-fresco/",
+   "lang": "es",
+   "food": "fresh-chorizo",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto dura el chorizo en el refrigerador",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    },
+    {
+     "q": "cuanto dura un chorizo despues de quitar la piel ?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-chuletas-cordero/",
+   "lang": "es",
+   "food": "lamb-chops",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuántos días pueden estar las chuletas de cordero en el frigorífico",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-conejo/",
+   "lang": "es",
+   "food": "rabbit",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "se puede guardar un conejo en el congelador después del beneficio",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-crema-cacahuate/",
+   "lang": "es",
+   "food": "peanut-butter",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "la crema de cacahuate va en el refrigerador?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3.5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-ensalada-camarones/",
+   "lang": "es",
+   "food": "shrimp-salad",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto dura ensalada de camarones con limon en la nevera",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-grosellas/",
+   "lang": "es",
+   "food": "currants",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "grosellas ¿se pueden congelar?",
+     "imp": 5,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-jamon-cocido/",
+   "lang": "es",
+   "food": "cooked-ham",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto dura el jamón sin refrigerar",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-jugo-arandano/",
+   "lang": "es",
+   "food": "cranberry-juice",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "jugo de arandanos comprado cuanto dura en la heladera",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-lengua-res/",
+   "lang": "es",
+   "food": "beef-tongue",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto dura el labio de res y la lengua",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-macarons/",
+   "lang": "es",
+   "food": "french-macarons",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "se pueden congelar los macarons",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-macarrones/",
+   "lang": "es",
+   "food": "macaroni",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto duran los macarrones",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-mango/",
+   "lang": "es",
+   "food": "mango",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuantos dias dura un mango",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-masa-galletas/",
+   "lang": "es",
+   "food": "cookie-dough",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuantos dias dura la masa de galleta en el congelación",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7.5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-menudencias-ave/",
+   "lang": "es",
+   "food": "giblets",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto tiempo duran unas menudencias en el congelador?",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-mozzarella-fresca/",
+   "lang": "es",
+   "food": "fresh-mozzarella",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto tiempo se puede guardar la mozzarella fresca en la nevera",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-muslos-pollo/",
+   "lang": "es",
+   "food": "chicken-thighs",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuánto dura en la nevera muslos de pollo guisados",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-oregano-seco/",
+   "lang": "es",
+   "food": "dried-oregano",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto tiempo mantienen las propiedades el oregano seco en un bote de cristal hermetico",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-papas/",
+   "lang": "es",
+   "food": "potatoes",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuánto tiempo duran las papas",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-pasta-cocida/",
+   "lang": "es",
+   "food": "cooked-pasta",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto dura la pasta cocinada en el frigorifico",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-pasta-hojaldre/",
+   "lang": "es",
+   "food": "puff-pastry",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto tiempo dura la pasta de hojaldre en el refrigerador",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-pastel-pastor/",
+   "lang": "es",
+   "food": "shepherds-pie",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuánto tiempo dura el pastel de papasen el refrigerador",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3.5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-pastel/",
+   "lang": "es",
+   "food": "cake",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuánto tiempo dura un pastel en la nevera",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-pato/",
+   "lang": "es",
+   "food": "duck",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto duran en nevera pato estofado",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-pechugas-pollo-rellenas/",
+   "lang": "es",
+   "food": "stuffed-chicken-breasts",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "el pollo relleno cocinado en salsa congelado cuanto dura",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-pesto/",
+   "lang": "es",
+   "food": "pesto",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto dura un bote de pesto abierto",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-pizza/",
+   "lang": "es",
+   "food": "pizza",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto dura una pizza fresca en el congelador",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4.5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-pollo-cocido/",
+   "lang": "es",
+   "food": "cooked-chicken",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuánto dura el pollo cocido en el refrigerador comparativa",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-pollo-rostizado/",
+   "lang": "es",
+   "food": "rotisserie-chicken",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "en cuánto tiempo un pollo rostizado",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-queso-brie/",
+   "lang": "es",
+   "food": "brie",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "conservación del queso brie",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-queso-cottage/",
+   "lang": "es",
+   "food": "cottage-cheese",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto dura el queso cotage abierto",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    },
+    {
+     "q": "cuanto dura el queso cottage erfrigerdo",
+     "imp": 1,
+     "clicks": 2,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-queso-rallado/",
+   "lang": "es",
+   "food": "shredded-cheese",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "un queso rallado congelado cuanto dura",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3.5
+    },
+    {
+     "q": "cuanto aguanta el queso rallado sin caducar",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-rompope/",
+   "lang": "es",
+   "food": "eggnog",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuantos días dura el rompope",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 1
+    },
+    {
+     "q": "el rompope se debe de poner en el fridge o se deja a temperatura ambiente",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-rosbif/",
+   "lang": "es",
+   "food": "roast-beef",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "congelar rosbif",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-salsa-pizza/",
+   "lang": "es",
+   "food": "pizza-sauce",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto tiempo se puede guardar la salsa para pizza en la heladera",
+     "imp": 5,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-sardinas/",
+   "lang": "es",
+   "food": "sardines",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto duran las sardinas al horno en la nevera",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    },
+    {
+     "q": "cuantos dias se pueden tener sardinas sin limpiar en frigorifico",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-spam/",
+   "lang": "es",
+   "food": "spam",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto dura spam enlatado",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-tahini/",
+   "lang": "es",
+   "food": "tahini",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "el tahini caduca una vez abierto?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6
+    },
+    {
+     "q": "tahini en el frigorifico o no",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    },
+    {
+     "q": "tahini en frigo y cerrado cuantos dias dura",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-tomates-cherry/",
+   "lang": "es",
+   "food": "cherry-tomatoes",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuánto duran los tomates cherrys",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/es/cuanto-dura-yuca/",
+   "lang": "es",
+   "food": "cassava-yuca",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cuanto dura la yuca en el refrigerador",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    },
+    {
+     "q": "cuanto dura la yuca en el refrigerador sin cocinar",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-abricots/",
+   "lang": "fr",
+   "food": "apricots",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "abricot sec périmé durée",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-aioli/",
+   "lang": "fr",
+   "food": "aioli",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "aioli congelateur",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-aubergine/",
+   "lang": "fr",
+   "food": "eggplant",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "nombre jours aubergine comestible",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-blancs-oeufs/",
+   "lang": "fr",
+   "food": "egg-whites",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "conservation blancs d'oeufs combien temps",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "temps conservation blanc oeuf",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-brie/",
+   "lang": "fr",
+   "food": "brie",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de temps je garde le brie du marche au frigo",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-carambole/",
+   "lang": "fr",
+   "food": "star-fruit",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "conservation des caramboles",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-chapon/",
+   "lang": "fr",
+   "food": "capon",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de yemps se conserve un chapon au frais",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 3
+    },
+    {
+     "q": "combien de temps on peut garder un chapon au refrigerateur avant de la cuire",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 3
+    },
+    {
+     "q": "combien de temps se conserve un chapon",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    },
+    {
+     "q": "durée conservation chapon cru",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "chapon combien de temps au frigo",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    },
+    {
+     "q": "chapon fermier durée de conservztion",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    },
+    {
+     "q": "combien de temps conserver un chapon",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    },
+    {
+     "q": "combien de temps peut on garder un chapon surgelé",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    },
+    {
+     "q": "combien de temps pzut on garder un chapon au congélateur ?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-crabe-cuit/",
+   "lang": "fr",
+   "food": "cooked-crab",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de temps les patte crabes cuits se conservent ils au congelateur",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-emmental/",
+   "lang": "fr",
+   "food": "swiss-cheese",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "conserver emmental non râpé",
+     "imp": 1,
+     "clicks": 2,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-entrecote/",
+   "lang": "fr",
+   "food": "ribeye-steak",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de jours peut se conserver une entrecote (paquet ouvert) au frigo ?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "combien de temps garder au refrigerateur une cote de boeuf?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-farine-sarrasin/",
+   "lang": "fr",
+   "food": "buckwheat-flour",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "durée de consommation farine de sarrasin",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 4
+    },
+    {
+     "q": "temps de conservation farine de sarrasin",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-gateau/",
+   "lang": "fr",
+   "food": "cake",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combienn peut on garder au frigo gateau boston",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-ghee/",
+   "lang": "fr",
+   "food": "ghee",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "conservation du ghee",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    },
+    {
+     "q": "conservation ghee",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-guacamole/",
+   "lang": "fr",
+   "food": "guacamole",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "conservation du guacamole",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-haricots-conserve/",
+   "lang": "fr",
+   "food": "canned-beans",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "conserver fèves au lard ouvertes réfrigérateur combien de jours",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-haricots-cuits/",
+   "lang": "fr",
+   "food": "cooked-beans",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "haricots rouges cuits conservation frigo combien de temps",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-jambon-cuit/",
+   "lang": "fr",
+   "food": "cooked-ham",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "temps de conservation du jambon sans nitrites",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-ketchup/",
+   "lang": "fr",
+   "food": "ketchup",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de temps se conserve le ketchup entamé",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-kimchi/",
+   "lang": "fr",
+   "food": "kimchi",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "durée conservation kimchi à température ambiante",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-margarine/",
+   "lang": "fr",
+   "food": "margarine",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "durée conservation de la margarine",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-mayonnaise/",
+   "lang": "fr",
+   "food": "mayonnaise",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "mayonnaise après ouverture conserver au réfrigérateur température",
+     "imp": 10,
+     "clicks": 0,
+     "pos": 5.8
+    },
+    {
+     "q": "mayonnaise conservation après ouverture réfrigérateur température anses",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 5.5
+    },
+    {
+     "q": "mayonaise heinz combien conserver après ouverture",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-miso/",
+   "lang": "fr",
+   "food": "miso",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de temps peut-on conserver le miso",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    },
+    {
+     "q": "conservation miso",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    },
+    {
+     "q": "miso conservation acide",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-mortadelle/",
+   "lang": "fr",
+   "food": "bologna",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "conservation mortadelle sous vide",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-moules/",
+   "lang": "fr",
+   "food": "mussels",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "duree de conservation des moules au refrigerateur",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-olives/",
+   "lang": "fr",
+   "food": "olives",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de temps peut on conserver des olives aubfrigo ?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-paleron-boeuf/",
+   "lang": "fr",
+   "food": "chuck-roast",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "paleron de boeuf conservation avant cuisson",
+     "imp": 4,
+     "clicks": 0,
+     "pos": 6.5
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-parmesan/",
+   "lang": "fr",
+   "food": "parmesan-cheese",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "conserver le parmesan au congelateur",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    },
+    {
+     "q": "le parmesan combien de temps de conservation",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-pates-cuites/",
+   "lang": "fr",
+   "food": "cooked-pasta",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de temps des pates cuites conservent",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-poireaux/",
+   "lang": "fr",
+   "food": "leeks",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de temps peut on gardes poireaux au congélateur",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-poulet-cuit/",
+   "lang": "fr",
+   "food": "cooked-chicken",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "temso de conservation poulet en sauce",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 1
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-proteines-soja-rehydratees/",
+   "lang": "fr",
+   "food": "rehydrated-textured-soy-protein",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "protéines de soja texturées réhydratées conservation frigo durée",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-sauce-barbecue/",
+   "lang": "fr",
+   "food": "barbecue-sauce",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "une sauce barbecue périmée d'un mois c grave ?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-saumon-conserve/",
+   "lang": "fr",
+   "food": "canned-salmon",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de temps le saumon en conserve se garde",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-sorbets/",
+   "lang": "fr",
+   "food": "sorbet-sherbet",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "temperature conservation sorbet",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8.5
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-tomates-sechees/",
+   "lang": "fr",
+   "food": "sun-dried-tomatoes",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "combien de temps peut on conserver û bocal perime de tomates sechees",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-vinaigre-balsamique/",
+   "lang": "fr",
+   "food": "balsamic-vinegar",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "vinaigre balsamique date de conservation",
+     "imp": 1,
+     "clicks": 1,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/fr/conservation-yuzu/",
+   "lang": "fr",
+   "food": "yuzu",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "duree conservation yuzu fruit",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-abacate/",
+   "lang": "pt-br",
+   "food": "avocado",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo dura o abacate dentro de um potinho na geladeira",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-agua-coco/",
+   "lang": "pt-br",
+   "food": "coconut-water",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanti tempo dura agua de coco aberto na geladeira",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-bacon/",
+   "lang": "pt-br",
+   "food": "bacon",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "depois de fracionado e congelado, quanto tempo o bacon dura nestas condições?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    },
+    {
+     "q": "depois de fracionado e congelado, quanto tempo o bacon dura nestas condições? isso poderia ultrapassar o limite de validade?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7.5
+    },
+    {
+     "q": "quanto tempo o bacon dura na geladeira",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-banana/",
+   "lang": "pt-br",
+   "food": "bananas",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo dura banana na geladeira",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-bolo/",
+   "lang": "pt-br",
+   "food": "cake",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo dura bolo caseiro simples na geladeira",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    },
+    {
+     "q": "bolo na geladeira estraga?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    },
+    {
+     "q": "um bolo dura quanto dias na geladeira",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 5
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-cevada/",
+   "lang": "pt-br",
+   "food": "barley",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto e o periodo de vida da cevada",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-cogumelos/",
+   "lang": "pt-br",
+   "food": "mushrooms",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "cogumelos congelados em natura tem quanto tempo de duracao",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 4
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-farinha-integral/",
+   "lang": "pt-br",
+   "food": "whole-wheat-flour",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo dura a farinha de trigo integral",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2.5
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-fuba/",
+   "lang": "pt-br",
+   "food": "cornmeal",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo a fubá hidratqda fica na geladeira?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 1.5
+    },
+    {
+     "q": "quanto tempo a fubá hidratante fica na geladeira?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-goiaba/",
+   "lang": "pt-br",
+   "food": "guava",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "funk da gooiaba na geladeira",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    },
+    {
+     "q": "quanto tempo dura um doce de goiaba na geladeira",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-kefir/",
+   "lang": "pt-br",
+   "food": "kefir",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "qual prazo de validado do kefir na geladeira",
+     "imp": 3,
+     "clicks": 0,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-legumes-cozidos/",
+   "lang": "pt-br",
+   "food": "cooked-vegetables",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "legumes cozidos no vapor podem ficar na geladeira quantos dias?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-leite-condensado-adocado/",
+   "lang": "pt-br",
+   "food": "sweetened-condensed-milk",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo dura leite condensado aberto geladeira",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-linguica-crua/",
+   "lang": "pt-br",
+   "food": "raw-sausage",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "linguiça que dura anos",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 2.5
+    },
+    {
+     "q": "quanto tempo linguica dura na geladeira",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5
+    },
+    {
+     "q": "posso deicha linguiça de porco aberta na geladeira",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 8
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-maple-syrup/",
+   "lang": "pt-br",
+   "food": "maple-syrup",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "conservacao xarope artesanal geladeira qnt tempo",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 2.5
+    },
+    {
+     "q": "quanto tempo dura xarope artesanal geladeira",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6.5
+    },
+    {
+     "q": "xarope simples dura quanto tempo na geladeira",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-paleta-suina/",
+   "lang": "pt-br",
+   "food": "pork-shoulder",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "posso deixarpernil temperdao na geladeira  por uma semana",
+     "imp": 2,
+     "clicks": 1,
+     "pos": 6
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-panqueca-waffle-congelado/",
+   "lang": "pt-br",
+   "food": "frozen-pancakes-waffles",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo dura panqueca na geladeira",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 7
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-pao/",
+   "lang": "pt-br",
+   "food": "bread",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo um pao artesanal dura?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 8.5
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-peixe-cozido/",
+   "lang": "pt-br",
+   "food": "cooked-fish",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quantos dias o peixe dura na geladeira",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-picole/",
+   "lang": "pt-br",
+   "food": "popsicles",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo demora para um picole congelar",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-pizza/",
+   "lang": "pt-br",
+   "food": "pizza",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "pizza na geladeira pode comer depois 72 horas?",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 9
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-presunto-cozido/",
+   "lang": "pt-br",
+   "food": "cooked-ham",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "presunto caseiro dura quto tempo?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 3
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-pudim/",
+   "lang": "pt-br",
+   "food": "pudding",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "pode comer pudim depois dele ter sido tirando da geladeira e ter ficado em temperatura ambiente?",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 6
+    },
+    {
+     "q": "quantas hora o pudim gelado fica no freezer",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 2
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-pure-batata/",
+   "lang": "pt-br",
+   "food": "mashed-potatoes",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo dura purê de batata na geladeira",
+     "imp": 2,
+     "clicks": 0,
+     "pos": 5.5
+    }
+   ]
+  },
+  {
+   "path": "/pt-br/quanto-dura-uva/",
+   "lang": "pt-br",
+   "food": "grapes",
+   "variant": "food",
+   "keywords": [
+    {
+     "q": "quanto tempo duram uvas no friorifico",
+     "imp": 1,
+     "clicks": 0,
+     "pos": 10
+    }
+   ]
+  }
+ ]
+}

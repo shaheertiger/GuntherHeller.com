@@ -1,0 +1,17 @@
+---
+/**
+ * Revived localised shelf-life pages at their old URLs (/de/haltbarkeit-…/, /es/cuanto-dura-…/, /fr/conservation-…/,
+ * /pt-br/quanto-dura-…/): only the ones Bing still ranks (data/revived.json).
+ */
+import RevivedPage from "../../components/RevivedPage.astro";
+import { REVIVED, type RevivedPage as Page } from "../../lib/revived";
+
+export function getStaticPaths() {
+  return REVIVED.filter((p) => p.lang !== "en").map((page) => {
+    const [, lang, slug] = page.path.split("/");
+    return { params: { lang, slug }, props: { page } };
+  });
+}
+const { page } = Astro.props as { page: Page };
+---
+<RevivedPage page={page} />

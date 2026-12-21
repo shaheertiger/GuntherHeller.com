@@ -2,6 +2,7 @@ import { NFOODS, NCATS, RANKINGS, HUB_CHAINS, nurl, byDemand, chainOf } from "./
 import { REVIEWER, personUrl } from "./people";
 import { abs } from "./site";
 import { lastmodOf } from "./lastmod";
+import { REVIVED, HUB } from "./revived";
 
 /**
  * Sitemaps list every built, indexable page with the date its own content last changed (src/lib/lastmod.ts), never
@@ -15,6 +16,7 @@ export const SECTIONS: Record<string, () => string[]> = {
     "/methodology/", "/about/", "/editorial-policy/", "/contact/", personUrl(REVIEWER), "/privacy/", "/terms/",
   ],
   restaurants: () => [nurl.restaurants(), ...HUB_CHAINS.map((c) => nurl.chain(c)), ...[...NFOODS].filter((f) => chainOf(f)).sort(byDemand).map((f) => nurl.food(f))],
+  storage: () => [HUB, ...REVIVED.map((p) => p.path)],
   ...Object.fromEntries(Array.from({ length: Math.ceil(foods.length / CHUNK) }, (_, i) => [`foods-${i + 1}`, () => foods.slice(i * CHUNK, (i + 1) * CHUNK)])),
 };
 

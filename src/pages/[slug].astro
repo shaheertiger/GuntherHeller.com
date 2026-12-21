@@ -1,0 +1,15 @@
+---
+/**
+ * Revived English shelf-life pages at their old root URLs (/how-long-does-{food}-last/, /does-{food}-go-bad/,
+ * /can-you-freeze-{food}/, /{food}-left-out-overnight/): only the ones Bing still ranks (data/revived.json).
+ * Any other root path has no page and falls through to the on-demand route (301 or 410, src/lib/gone.mjs).
+ */
+import RevivedPage from "../components/RevivedPage.astro";
+import { REVIVED, type RevivedPage as Page } from "../lib/revived";
+
+export function getStaticPaths() {
+  return REVIVED.filter((p) => p.lang === "en").map((page) => ({ params: { slug: page.path.slice(1, -1) }, props: { page } }));
+}
+const { page } = Astro.props as { page: Page };
+---
+<RevivedPage page={page} />
